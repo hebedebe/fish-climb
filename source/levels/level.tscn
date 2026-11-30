@@ -636,6 +636,34 @@ _data = {
 }
 point_count = 7
 
+[sub_resource type="Curve2D" id="Curve2D_sllqb"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(-34.898827, -157.04472, 34.898827, 157.04472, 794, 1118, 628.1789, 296.64, -628.1789, -296.64, -775.4285, 1039.2858, -331.53885, 610.7295, 331.53885, -610.7295, -1961.4285, -792.71423, 17.449413, -331.53885, -17.449413, 331.53885, 357, -833, 104.69648, -226.84238, -104.69648, 226.84238, -60, -470, -52.34824, 0, 52.34824, 0, 7, 412, -331.53885, -383.8871, 331.53885, 383.8871, 1003, 768)
+}
+point_count = 7
+
+[sub_resource type="Curve2D" id="Curve2D_f1a0d"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(-189.03728, 111.198395, 189.03728, -111.198395, -1050, -301.4297, -133.43808, -83.398796, 133.43808, 83.398796, 1104, -407.4297, 55.599197, -55.599197, -55.599197, 55.599197, 1273, 205.57031, 138.998, -22.23968, -138.998, 22.23968, 344, -48.429688, 111.198395, 0, -111.198395, 0, 91, 352.5703, 44.47936, 0, -44.47936, 0, -501, -48.429688, 88.95872, 100.07856, -88.95872, -100.07856, -1260.999, 247.57422)
+}
+point_count = 7
+
+[sub_resource type="Curve2D" id="Curve2D_1dme8"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(66.60228, -125.804306, -66.60228, 125.804306, -1240.5714, -1050.2852, -170.20583, -192.40659, 170.20583, 192.40659, -874.5714, -719.28516, -81.40279, -177.60608, 81.40279, 177.60608, -586.5714, -70.28516, -281.20963, -162.80557, 281.20963, 162.80557, -110.57141, 795.71484, -192.40659, 44.40152, 192.40659, -44.40152, 1288.4286, 1097.7148, -14.800507, 185.00633, 14.800507, -185.00633, 1749.4286, 924.71484, 421.81445, 207.20709, -421.81445, -207.20709, -225.57141, -978.28516)
+}
+point_count = 7
+
+[sub_resource type="Curve2D" id="Curve2D_ogdwf"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -736.80005, -214.80078, 0, 0, 0, 0, -919.80005, 73.19922, 0, 0, 0, 0, -395.80005, 270.19922, 0, 0, 0, 0, 1439.2, 152.19922, 0, 0, 0, 0, 613.19995, -280.80078)
+}
+point_count = 5
+
 [node name="TestLevel" type="Node" unique_id=1147868162]
 
 [node name="Background" type="Node2D" parent="." unique_id=943117830]
@@ -1619,9 +1647,46 @@ curve = SubResource("Curve2D_3qkds")
 script = ExtResource("3_yu8j2")
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
+[node name="CurvedTerrain" type="Path2D" parent="Level" unique_id=1603126513]
+texture_filter = 4
+position = Vector2(-14722, -31596)
+curve = SubResource("Curve2D_sllqb")
+script = ExtResource("3_yu8j2")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain2" type="Path2D" parent="Level" unique_id=1083096218]
+texture_filter = 4
+position = Vector2(-11479, -33335.57)
+curve = SubResource("Curve2D_f1a0d")
+script = ExtResource("3_yu8j2")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="HangingPlatform3" parent="Level" unique_id=1306662845 instance=ExtResource("21_grxpw")]
+position = Vector2(-8264, -33808)
+
+[node name="HangingPlatform4" parent="Level" unique_id=2001015356 instance=ExtResource("21_grxpw")]
+position = Vector2(-6346, -34529)
+
+[node name="HangingPlatform5" parent="Level" unique_id=356091534 instance=ExtResource("21_grxpw")]
+position = Vector2(-4414, -35264)
+
+[node name="CurvedTerrain3" type="Path2D" parent="Level" unique_id=795036150]
+texture_filter = 4
+position = Vector2(-1998.4286, -34782.715)
+curve = SubResource("Curve2D_1dme8")
+script = ExtResource("3_yu8j2")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain4" type="Path2D" parent="Level" unique_id=639250280]
+texture_filter = 4
+position = Vector2(2246.8, -34530.2)
+curve = SubResource("Curve2D_ogdwf")
+script = ExtResource("3_yu8j2")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
 [node name="PostProcess" parent="." unique_id=1121221467 instance=ExtResource("22_m5nn3")]
 
 [node name="GameOverlay" parent="." unique_id=657389411 instance=ExtResource("25_kloy6")]
 
 [node name="Player" parent="." unique_id=1896629207 instance=ExtResource("26_uvro3")]
-position = Vector2(17, 81)
+position = Vector2(-8273, -29566)

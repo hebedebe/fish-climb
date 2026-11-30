@@ -71,6 +71,9 @@ func _ready() -> void:
 	create_child_nodes()
 	_generate_terrain()
 	
+	if (!generate_collision):
+		process_mode = Node.PROCESS_MODE_DISABLED
+	
 	curve.changed.connect(editor_generate_terrain)
 
 func create_child_nodes() -> void:
