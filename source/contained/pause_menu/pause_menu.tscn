@@ -5,7 +5,7 @@
 [ext_resource type="Shader" uid="uid://cis7hl82hoo7r" path="res://source/common/shaders/water.gdshader" id="2_jkalf"]
 [ext_resource type="Script" uid="uid://ctj52ol5st0sb" path="res://source/contained/events/scripts/event_trigger.gd" id="2_jtk1q"]
 [ext_resource type="Script" uid="uid://bp1ybfc8lh1nw" path="res://source/contained/misc/scripts/water_rect.gd" id="3_am6jd"]
-[ext_resource type="Script" uid="uid://crwf7wnbr427k" path="res://source/contained/pause_menu/scripts/quit_button.gd" id="3_dkg16"]
+[ext_resource type="Script" uid="uid://crwf7wnbr427k" path="res://source/contained/pause_menu/scripts/menu_button.gd" id="3_dkg16"]
 [ext_resource type="Script" uid="uid://cjmmhbp1b5312" path="res://addons/StyleboxFancy/StyleBorder.gd" id="3_itf5k"]
 [ext_resource type="Script" uid="uid://bcbsc627eevsr" path="res://source/contained/pause_menu/scripts/sound_slider.gd" id="3_pmjhf"]
 [ext_resource type="Script" uid="uid://bkl6g25jwb47h" path="res://addons/StyleboxFancy/StyleBoxFancy.gd" id="4_lxr6y"]
@@ -461,13 +461,14 @@ pressed_sound = ExtResource("8_atvq0")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
-[node name="Quit" type="Button" parent="PauseMenu/PausePanel/VBoxContainer" unique_id=241834269]
+[node name="Menu" type="Button" parent="PauseMenu/PausePanel/VBoxContainer" unique_id=241834269]
 layout_mode = 2
 theme = ExtResource("2_fuwgk")
 text = " "
 script = ExtResource("3_dkg16")
+main_menu_scene = "uid://cd16ous8alsgl"
 
-[node name="ButtonEffectManager2" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/Quit" unique_id=1757833416]
+[node name="ButtonEffectManager2" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/Menu" unique_id=1757833416]
 physics_interpolation_mode = 0
 anchors_preset = 0
 mouse_filter = 2
@@ -478,7 +479,7 @@ pressed_sound = ExtResource("8_atvq0")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
-[node name="Label" type="Label" parent="PauseMenu/PausePanel/VBoxContainer/Quit" unique_id=174215825]
+[node name="Label" type="Label" parent="PauseMenu/PausePanel/VBoxContainer/Menu" unique_id=174215825]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -486,7 +487,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_fuwgk")
-text = "Quit"
+text = "Menu"
 horizontal_alignment = 1
 
 [node name="AppearingControl" type="Control" parent="PauseMenu/PausePanel" unique_id=1019635844]
