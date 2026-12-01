@@ -7,6 +7,9 @@
 [ext_resource type="Script" uid="uid://b48ba4khivb4" path="res://source/contained/main_menu/scripts/credits_button.gd" id="3_8upjd"]
 [ext_resource type="FontFile" uid="uid://c133g8c5fvpir" path="res://data/dialogue_bubbles/rock/Aquifer.ttf" id="3_cg4oe"]
 [ext_resource type="Script" uid="uid://ctm78be4cx2f7" path="res://source/contained/main_menu/scripts/quit_button.gd" id="4_cg4oe"]
+[ext_resource type="Script" uid="uid://dmtv6vw6acjpk" path="res://source/contained/ui/scripts/control_effect_manager.gd" id="5_thjcu"]
+[ext_resource type="AudioStream" uid="uid://chxkakk7n5kty" path="res://source/common/sounds/tick.mp3" id="6_b2h01"]
+[ext_resource type="AudioStream" uid="uid://bf4xk61uuey88" path="res://source/common/sounds/fish_slap.mp3" id="7_3iajn"]
 
 [node name="MainMenu" type="Node" unique_id=1926008921]
 script = ExtResource("1_6guge")
@@ -57,12 +60,34 @@ theme = ExtResource("2_8upjd")
 text = "Play"
 script = ExtResource("1_eyfa8")
 
+[node name="ButtonEffectManager2" type="Control" parent="Canvas/Control/CenterContainer/VBoxContainer/PlayButton" unique_id=412098981]
+physics_interpolation_mode = 0
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("5_thjcu")
+hover_sound = ExtResource("6_b2h01")
+hover_sound_volume = -15.0
+pressed_sound = ExtResource("7_3iajn")
+pressed_sound_volume = -5.0
+metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
 [node name="SettingsButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=806372027]
 layout_mode = 2
 theme = ExtResource("2_8upjd")
 disabled = true
 text = "Settings"
 script = ExtResource("2_6guge")
+
+[node name="ButtonEffectManager2" type="Control" parent="Canvas/Control/CenterContainer/VBoxContainer/SettingsButton" unique_id=1642316632]
+physics_interpolation_mode = 0
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("5_thjcu")
+hover_sound = ExtResource("6_b2h01")
+hover_sound_volume = -15.0
+pressed_sound = ExtResource("7_3iajn")
+pressed_sound_volume = -5.0
+metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
 [node name="CreditsButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=1601742286]
 layout_mode = 2
@@ -71,10 +96,32 @@ disabled = true
 text = "Credits"
 script = ExtResource("3_8upjd")
 
+[node name="ButtonEffectManager2" type="Control" parent="Canvas/Control/CenterContainer/VBoxContainer/CreditsButton" unique_id=1979569746]
+physics_interpolation_mode = 0
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("5_thjcu")
+hover_sound = ExtResource("6_b2h01")
+hover_sound_volume = -15.0
+pressed_sound = ExtResource("7_3iajn")
+pressed_sound_volume = -5.0
+metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
 [node name="QuitButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=111102554]
 layout_mode = 2
 theme = ExtResource("2_8upjd")
 text = "Quit"
 script = ExtResource("4_cg4oe")
+
+[node name="ButtonEffectManager2" type="Control" parent="Canvas/Control/CenterContainer/VBoxContainer/QuitButton" unique_id=1640762858]
+physics_interpolation_mode = 0
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("5_thjcu")
+hover_sound = ExtResource("6_b2h01")
+hover_sound_volume = -15.0
+pressed_sound = ExtResource("7_3iajn")
+pressed_sound_volume = -5.0
+metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
 [connection signal="pressed" from="Canvas/Control/CenterContainer/VBoxContainer/PlayButton" to="." method="play"]

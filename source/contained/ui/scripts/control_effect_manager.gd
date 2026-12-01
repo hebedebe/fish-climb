@@ -47,7 +47,7 @@ func _ready() -> void:
 
 ## used to prevent errors when playing during scene reload/change
 func try_play_sound(target: AudioStreamPlayer, ..._args):
-	if target.is_inside_tree():
+	if target.is_inside_tree() and !(get_parent() as Button).disabled:
 		target.play()
 
 func update_sounds() -> void:
