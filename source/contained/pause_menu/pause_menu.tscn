@@ -5,7 +5,7 @@
 [ext_resource type="Shader" uid="uid://cis7hl82hoo7r" path="res://source/common/shaders/water.gdshader" id="2_jkalf"]
 [ext_resource type="Script" uid="uid://ctj52ol5st0sb" path="res://source/contained/events/scripts/event_trigger.gd" id="2_jtk1q"]
 [ext_resource type="Script" uid="uid://bp1ybfc8lh1nw" path="res://source/contained/misc/scripts/water_rect.gd" id="3_am6jd"]
-[ext_resource type="Script" uid="uid://crwf7wnbr427k" path="res://source/contained/pause_menu/scripts/menu_button.gd" id="3_dkg16"]
+[ext_resource type="Script" uid="uid://crwf7wnbr427k" path="res://source/contained/pause_menu/scripts/main_menu_button.gd" id="3_dkg16"]
 [ext_resource type="Script" uid="uid://cjmmhbp1b5312" path="res://addons/StyleboxFancy/StyleBorder.gd" id="3_itf5k"]
 [ext_resource type="Script" uid="uid://bcbsc627eevsr" path="res://source/contained/pause_menu/scripts/sound_slider.gd" id="3_pmjhf"]
 [ext_resource type="Script" uid="uid://bkl6g25jwb47h" path="res://addons/StyleboxFancy/StyleBoxFancy.gd" id="4_lxr6y"]

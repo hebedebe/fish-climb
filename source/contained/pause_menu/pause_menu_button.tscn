@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://c7210hwoa8ptc"]
+
+[ext_resource type="Theme" uid="uid://7fikpqm7uett" path="res://source/contained/pause_menu/themes/pause_menu_theme.tres" id="1_mnkrb"]
+[ext_resource type="Script" uid="uid://c610jdqhl0ug7" path="res://source/contained/pause_menu/scripts/pause_menu_button_canvas_layer.gd" id="1_sq6gv"]
+[ext_resource type="Texture2D" uid="uid://bn7rttny6ato7" path="res://source/contained/pause_menu/textures/menu_icon.png" id="2_mnkrb"]
+[ext_resource type="Script" uid="uid://cyjtknpb1gdbx" path="res://source/contained/pause_menu/scripts/pause_menu_button.gd" id="3_sq6gv"]
+
+[node name="PauseMenuButton" type="Node" unique_id=1996901767]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1250997986]
+process_mode = 3
+layer = 10
+script = ExtResource("1_sq6gv")
+
+[node name="MenuButton" type="Button" parent="CanvasLayer" unique_id=740321611]
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 62.0
+offset_bottom = 57.0
+theme = ExtResource("1_mnkrb")
+script = ExtResource("3_sq6gv")
+metadata/_custom_type_script = "uid://nph4hph7elpv"
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/MenuButton" unique_id=1485167576]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -3.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_mnkrb")
+stretch_mode = 5
