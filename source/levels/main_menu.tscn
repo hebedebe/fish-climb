@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://cd16ous8alsgl"]
+
+[ext_resource type="Script" uid="uid://cwipn2gd7hefq" path="res://source/contained/main_menu/scripts/main_menu.gd" id="1_6guge"]
+[ext_resource type="Script" uid="uid://c4mw7nffsbayp" path="res://source/contained/main_menu/scripts/play_button.gd" id="1_eyfa8"]
+[ext_resource type="Script" uid="uid://qvlkxbs4kbx4" path="res://source/contained/main_menu/scripts/settings_button.gd" id="2_6guge"]
+[ext_resource type="Script" uid="uid://b48ba4khivb4" path="res://source/contained/main_menu/scripts/credits_button.gd" id="3_8upjd"]
+[ext_resource type="Script" uid="uid://ctm78be4cx2f7" path="res://source/contained/main_menu/scripts/quit_button.gd" id="4_cg4oe"]
+
+[node name="MainMenu" type="Node" unique_id=1926008921]
+script = ExtResource("1_6guge")
+play_scene = "uid://bo6jn8toptxc"
+scenes_to_preload = Array[String](["uid://bo6jn8toptxc", "uid://bf4fe4aelm51o"])
+
+[node name="Canvas" type="CanvasLayer" parent="." unique_id=2127463946]
+
+[node name="Control" type="Control" parent="Canvas" unique_id=1657724893]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="Canvas/Control" unique_id=89062829]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.035
+offset_bottom = 0.3199997
+text = "Fish Climb"
+horizontal_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="Canvas/Control" unique_id=1752392188]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.035
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 0.3199997
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Canvas/Control/CenterContainer" unique_id=279804156]
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=149188161]
+layout_mode = 2
+text = "Play"
+script = ExtResource("1_eyfa8")
+
+[node name="SettingsButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=806372027]
+layout_mode = 2
+disabled = true
+text = "Settings"
+script = ExtResource("2_6guge")
+
+[node name="CreditsButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=1601742286]
+layout_mode = 2
+disabled = true
+text = "Credits"
+script = ExtResource("3_8upjd")
+
+[node name="QuitButton" type="Button" parent="Canvas/Control/CenterContainer/VBoxContainer" unique_id=111102554]
+layout_mode = 2
+text = "Quit"
+script = ExtResource("4_cg4oe")
+
+[connection signal="pressed" from="Canvas/Control/CenterContainer/VBoxContainer/PlayButton" to="." method="play"]
