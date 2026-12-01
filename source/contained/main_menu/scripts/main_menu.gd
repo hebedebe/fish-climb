@@ -1,12 +1,15 @@
 extends Node
 
 @export_file("*.tscn") var play_scene: String
+@export_group("Preloading")
+@export var preload_scenes: bool = true
 @export_file("*.tscn") var scenes_to_preload: Array[String]
 
 func _ready() -> void:
-	print("preloading scenes..")
-	for scene in scenes_to_preload:
-		ResourceLoader.load_threaded_request(scene)
+	if preload_scenes:
+		print("preloading scenes..")
+		for scene in scenes_to_preload:
+			ResourceLoader.load_threaded_request(scene)
 
 func play():
 	print("Play")
