@@ -3,6 +3,7 @@
 class_name LevelSegment extends VisibleOnScreenNotifier2D
 
 const SAVE_PATH = "user://data/level_segments/"
+const AUTO_LOAD_ASYNC = true
 
 #@export_group("Tool Buttons")
 #@export_tool_button("Pack contained scene") var pack_action = pack_contents
@@ -105,6 +106,10 @@ func pack_contents() -> void:
 		var path := save_packed_scene(packed_scene)
 		if not path.is_empty():
 			segment_data.packed_scene_path = path
+			
+			# Scene will be ready for instantiation immediately
+			if AUTO_LOAD_ASYNC:
+				segment_data.start_load_async()
 			#contained_scene_node.queue_free() # nodes are now in the filesystem
 		else:
 			if Engine.is_editor_hint(): #undo owner setting
