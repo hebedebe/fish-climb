@@ -31,6 +31,7 @@ CustomisationManager="*uid://cau58pg1eso2j"
 GameTimer="*uid://wt222lxtogol"
 SilentWolf="*uid://b67jjn7skc31c"
 LeaderboardManager="*uid://crfp70xj7lvj1"
+BuildOverlay="*uid://ci5spsld76qi"
 
 [dialogue_manager]
 
