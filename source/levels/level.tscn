@@ -565,7 +565,7 @@ script = ExtResource("22_x0ggs")
 [sub_resource type="Curve2D" id="Curve2D_axqo2"]
 bake_interval = 150.0
 _data = {
-"points": PackedVector2Array(104.88001, 419.52005, -104.88001, -419.52005, 5714.2007, 4404.2676, 144.21002, 262.20004, -144.21002, -262.20004, 4746.2007, 3368.2668, -91.77001, 235.98003, 91.77001, -235.98003, 4555.2007, 1878.2672, 52.440006, 144.21002, -52.440006, -144.21002, 5151.2007, 770.2671, 196.65002, 262.20004, -196.65002, -262.20004, 3744.2002, 583.2671, 168.04639, 445.74005, -168.04639, -445.74005, 4944.2007, -2791.7336, 320, 43.573914, -320, -43.573914, 3787.2002, -3301.7336, 853.3777, 854.6052, -853.3777, -854.6052, -4373.7993, -3675.7336, 0, 0, 0, 0, -5631.7993, -7483.733, 0, 0, 0, 0, -4237.7993, -10645.733, 646.0756, -306.0358, -646.0756, 306.0358, -8449.801, -8211.733, -439.18362, -1881.6912, 439.18362, 1881.6912, -8419.801, 949.2668, -761.1975, -1112.7097, 761.1975, 1112.7097, -6209.7993, 6492.267, -2187.727, -621.086, 2187.727, 621.086, -1108.7998, 8940.267, -904.5901, 91.77001, 904.5901, -91.77001, 5789.199, 8724.268)
+"points": PackedVector2Array(104.88001, 419.52005, -104.88001, -419.52005, 5714.2007, 4404.2676, 144.21002, 262.20004, -144.21002, -262.20004, 4746.2007, 3368.2668, -91.77001, 235.98003, 91.77001, -235.98003, 4555.2007, 1878.2672, 52.440006, 144.21002, -52.440006, -144.21002, 5151.2007, 770.2671, 196.65002, 262.20004, -196.65002, -262.20004, 3744.2002, 583.2671, 168.04639, 445.74005, -168.04639, -445.74005, 4944.2007, -2791.7336, 320, 43.573914, -320, -43.573914, 3787.2002, -3301.7336, 853.3777, 854.6052, -853.3777, -854.6052, -4373.7993, -3675.7336, -5.0544724, 60.65367, 5.0544724, -60.65367, -5631.7993, -7483.733, 112.78575, 75.1905, -112.78575, -75.1905, -4237.7993, -10645.733, 552.70087, -331.97324, -552.70087, 331.97324, -8449.801, -8211.733, -439.18362, -1881.6912, 439.18362, 1881.6912, -8419.801, 949.2668, -761.1975, -1112.7097, 761.1975, 1112.7097, -6209.7993, 6492.267, -2187.727, -621.086, 2187.727, 621.086, -1108.7998, 8940.267, -904.5901, 91.77001, 904.5901, -91.77001, 5789.199, 8724.268)
 }
 point_count = 15
 
@@ -680,6 +680,7 @@ segment_data = SubResource("Resource_3vro1")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain" type="Path2D" parent="Background/Terrain/LevelSegment" unique_id=804298422]
+process_mode = 4
 texture_filter = 4
 position = Vector2(72.90913, -662.6515)
 curve = SubResource("Curve2D_atrxo")
@@ -691,6 +692,7 @@ visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain2" type="Path2D" parent="Background/Terrain/LevelSegment" unique_id=1202189113]
+process_mode = 4
 texture_filter = 4
 position = Vector2(-72.90915, 662.65155)
 curve = SubResource("Curve2D_n4g7x")
@@ -709,6 +711,7 @@ segment_data = SubResource("Resource_vnk16")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain3" type="Path2D" parent="Background/Terrain/LevelSegment2" unique_id=970427350]
+process_mode = 4
 texture_filter = 4
 position = Vector2(1301.0796, 441.7612)
 curve = SubResource("Curve2D_ukwr8")
@@ -721,6 +724,7 @@ visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain5" type="Path2D" parent="Background/Terrain/LevelSegment2" unique_id=1299070874]
+process_mode = 4
 texture_filter = 4
 position = Vector2(-1301.0796, -441.76172)
 curve = SubResource("Curve2D_kogck")
@@ -739,6 +743,7 @@ segment_data = SubResource("Resource_5y6gm")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain4" type="Path2D" parent="Background/Terrain/LevelSegment3" unique_id=645654014]
+process_mode = 4
 texture_filter = 4
 position = Vector2(2639.5334, 603.28375)
 curve = SubResource("Curve2D_rtcij")
@@ -751,6 +756,7 @@ visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain9" type="Path2D" parent="Background/Terrain/LevelSegment3" unique_id=167710054]
+process_mode = 4
 texture_filter = 4
 position = Vector2(-2639.5332, -603.2832)
 curve = SubResource("Curve2D_ddeq6")
@@ -769,6 +775,7 @@ segment_data = SubResource("Resource_plgmo")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain7" type="Path2D" parent="Background/Terrain/LevelSegment4" unique_id=1247010327]
+process_mode = 4
 texture_filter = 4
 position = Vector2(996.6002, -1691.3506)
 curve = SubResource("Curve2D_sgadm")
@@ -780,6 +787,7 @@ visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain8" type="Path2D" parent="Background/Terrain/LevelSegment4" unique_id=2088259998]
+process_mode = 4
 texture_filter = 4
 position = Vector2(-996.6002, 1691.3496)
 curve = SubResource("Curve2D_humu5")
@@ -798,6 +806,7 @@ segment_data = SubResource("Resource_mby34")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain6" type="Path2D" parent="Background/Terrain/LevelSegment5" unique_id=484585236]
+process_mode = 4
 texture_filter = 4
 position = Vector2(-9.765625e-05, 0.000390625)
 curve = SubResource("Curve2D_oiyxd")
@@ -816,6 +825,7 @@ segment_data = SubResource("Resource_0e3cs")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain10" type="Path2D" parent="Background/Terrain/LevelSegment6" unique_id=1575785206]
+process_mode = 4
 texture_filter = 4
 position = Vector2(0, 0.00024414063)
 curve = SubResource("Curve2D_x0ggs")
@@ -1689,4 +1699,4 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 [node name="GameOverlay" parent="." unique_id=657389411 instance=ExtResource("25_kloy6")]
 
 [node name="Player" parent="." unique_id=1896629207 instance=ExtResource("26_uvro3")]
-position = Vector2(-8273, -29566)
+position = Vector2(-14012, -31268)
