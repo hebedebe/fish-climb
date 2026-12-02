@@ -26,7 +26,8 @@ func flip(strength: float, flip_direction: FlipDirection) -> void:
 func update_customisation() -> void:
 	var shader_material: ShaderMaterial = material
 	
-	shader_material.set_shader_parameter(&"pattern", get_pattern_texture())
+	if has_pattern_texture():
+		shader_material.set_shader_parameter(&"pattern", get_pattern_texture())
 	shader_material.set_shader_parameter(&"pattern_tint", CustomisationManager.player_pattern_tint)
 	shader_material.set_shader_parameter(&"base_tint", CustomisationManager.player_base_tint)
 	shader_material.set_shader_parameter(&"pattern_strength", CustomisationManager.player_pattern_strength)
@@ -46,13 +47,9 @@ func get_bone_transform(idx: int) -> Transform2D:
 func get_bone_global_transform(idx: int) -> Transform2D:
 	return get_bone(idx).global_transform
 	
-func get_pattern_texture() -> Resource:
-	var image
-	if (not CustomisationManager.player_pattern_path.is_empty()
-			and FileAccess.file_exists(CustomisationManager.player_pattern_path)):
-		image = Utilities.load_image_texture(CustomisationManager.player_pattern_path, true)
+func has_pattern_texture() -> bool:
+	return (not CustomisationManager.player_pattern_path.is_empty()
+			and FileAccess.file_exists(CustomisationManager.player_pattern_path))
 	
-	if !image:
-		image = load("res://source/contained/player/textures/fish.png")
-	
-	return image
+func get_pattern_texture() -> ImageTexture:
+	return Utilities.load_image_texture(CustomisationManager.player_pattern_path, true)
