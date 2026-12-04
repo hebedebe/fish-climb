@@ -45,7 +45,7 @@ stiffness = 40.0
 [node name="Platform" type="RigidBody2D" parent="." unique_id=1560873381]
 collision_layer = 3
 collision_mask = 3
-mass = 10.0
+mass = 5.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform" unique_id=964247709]
 position = Vector2(0, 188)

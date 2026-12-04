@@ -1743,7 +1743,7 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain4" type="Path2D" parent="Level/LevelSegment21" unique_id=639250280]
 texture_filter = 4
-position = Vector2(2122.6143, 126.25783)
+position = Vector2(1772.8142, 207.45705)
 curve = SubResource("Curve2D_ogdwf")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
@@ -1754,4 +1754,4 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 [node name="GameOverlay" parent="." unique_id=657389411 instance=ExtResource("25_kloy6")]
 
 [node name="Player" parent="." unique_id=1896629207 instance=ExtResource("26_uvro3")]
-position = Vector2(-8898, -30022)
+position = Vector2(-10976, -34020)
