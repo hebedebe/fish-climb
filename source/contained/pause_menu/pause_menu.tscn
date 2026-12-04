@@ -16,6 +16,7 @@
 [ext_resource type="Script" uid="uid://nph4hph7elpv" path="res://source/contained/pause_menu/scripts/squish_button.gd" id="8_h3lid"]
 [ext_resource type="AudioStream" uid="uid://3pfmhmdckqi2" path="res://source/contained/pause_menu/sounds/slider_tick.mp3" id="12_0xran"]
 [ext_resource type="Script" uid="uid://c2utkakehsrcq" path="res://source/contained/settings/scripts/settings_option_button.gd" id="12_cksnl"]
+[ext_resource type="Script" uid="uid://c7wh5eose61tk" path="res://source/contained/ui/scripts/control_hover.gd" id="14_0rbap"]
 [ext_resource type="Script" uid="uid://d0omsjfrqemt7" path="res://source/contained/pause_menu/scripts/color_picker_button.gd" id="14_hvmt2"]
 [ext_resource type="Script" uid="uid://exhb4r7v6l3r" path="res://source/contained/settings/scripts/antialiasing_box.gd" id="14_yxgq6"]
 [ext_resource type="Script" uid="uid://qtuywdxikejb" path="res://source/contained/pause_menu/scripts/show_timer_check_box.gd" id="15_wsr1x"]
@@ -167,6 +168,13 @@ grow_vertical = 2
 theme = ExtResource("2_fuwgk")
 text = "Resume"
 horizontal_alignment = 1
+
+[node name="ControlHover" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/Resume" unique_id=895979811]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_0rbap")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
 
 [node name="AudioContainer" type="FoldableContainer" parent="PauseMenu/PausePanel/VBoxContainer" unique_id=526770003]
 layout_mode = 2
@@ -358,6 +366,13 @@ pressed_sound = ExtResource("8_atvq0")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
+[node name="ControlHover" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer/GrassQuality/OptionButton" unique_id=1750963228]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_0rbap")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
 [node name="WaterQuality" type="HBoxContainer" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer" unique_id=1253010323]
 layout_mode = 2
 
@@ -397,6 +412,13 @@ hover_sound_volume = -15.0
 pressed_sound = ExtResource("8_atvq0")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
+[node name="ControlHover" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer/WaterQuality/OptionButton" unique_id=240381083]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_0rbap")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
 
 [node name="Antialiasing" type="HBoxContainer" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer" unique_id=1361566507]
 layout_mode = 2
@@ -490,6 +512,13 @@ theme = ExtResource("2_fuwgk")
 text = "Menu"
 horizontal_alignment = 1
 
+[node name="ControlHover" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/Menu" unique_id=1547214387]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_0rbap")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
 [node name="AppearingControl" type="Control" parent="PauseMenu/PausePanel" unique_id=1019635844]
 layout_mode = 2
 mouse_filter = 2
@@ -539,6 +568,13 @@ hover_sound_volume = -15.0
 pressed_sound = ExtResource("8_atvq0")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
+[node name="ControlHover" type="Control" parent="PauseMenu/ResetSaveButton" unique_id=2080660534]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_0rbap")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
 
 [node name="CustomisationPanel" type="PanelContainer" parent="PauseMenu" unique_id=1968978902]
 layout_mode = 1
@@ -639,13 +675,13 @@ script = ExtResource("17_ijfxw")
 custom_minimum_size = Vector2(20, 0)
 layout_mode = 2
 
-[node name="PickPattern" type="Button" parent="PauseMenu/CustomisationPanel/VBoxContainer" unique_id=1905799957]
+[node name="UploadPattern" type="Button" parent="PauseMenu/CustomisationPanel/VBoxContainer" unique_id=1905799957]
 layout_mode = 2
-text = "Pick Pattern"
+text = "Upload Pattern"
 script = ExtResource("17_71yj7")
 file_types = ".jpg, .png, .webp, .jfif, .jpeg"
 
-[node name="FileDialog" type="FileDialog" parent="PauseMenu/CustomisationPanel/VBoxContainer/PickPattern" unique_id=45463338]
+[node name="FileDialog" type="FileDialog" parent="PauseMenu/CustomisationPanel/VBoxContainer/UploadPattern" unique_id=45463338]
 oversampling_override = 1.0
 title = "Open a File"
 position = Vector2i(0, 36)
@@ -658,13 +694,13 @@ access = 2
 filters = PackedStringArray("*.png", "*.jpg", "*.jpeg", "*.webp", "*.svg")
 use_native_dialog = true
 
-[node name="SaverNode" type="Node" parent="PauseMenu/CustomisationPanel/VBoxContainer/PickPattern" unique_id=1446902802]
+[node name="SaverNode" type="Node" parent="PauseMenu/CustomisationPanel/VBoxContainer/UploadPattern" unique_id=1446902802]
 script = ExtResource("22_itu50")
 save_mode = 1
 properties_to_save = Array[StringName]([&"save_by_path"])
 metadata/_custom_type_script = "uid://dxmcvmej7jj70"
 
-[node name="ButtonEffectManager2" type="Control" parent="PauseMenu/CustomisationPanel/VBoxContainer/PickPattern" unique_id=373755166]
+[node name="ButtonEffectManager2" type="Control" parent="PauseMenu/CustomisationPanel/VBoxContainer/UploadPattern" unique_id=373755166]
 physics_interpolation_mode = 0
 anchors_preset = 0
 mouse_filter = 2
@@ -674,6 +710,13 @@ hover_sound_volume = -15.0
 pressed_sound = ExtResource("8_atvq0")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
+[node name="ControlHover" type="Control" parent="PauseMenu/CustomisationPanel/VBoxContainer/UploadPattern" unique_id=1188444126]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("14_0rbap")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
 
 [node name="AppearingControl" type="Control" parent="PauseMenu/CustomisationPanel" unique_id=522643560]
 layout_mode = 2
