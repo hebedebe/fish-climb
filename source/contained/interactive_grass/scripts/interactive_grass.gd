@@ -17,8 +17,7 @@ func _ready() -> void:
 		
 	body_entered.connect(_on_body_entered)
 	SettingsManager.graphics_settings_changed.connect(on_graphics_settings_changed)
-	#process_thread_group = Node.PROCESS_THREAD_GROUP_SUB_THREAD
-	#on_graphics_settings_changed()
+	on_graphics_settings_changed()
 
 func _on_body_entered(body: Node2D) -> void:
 	if not animate_grass:
