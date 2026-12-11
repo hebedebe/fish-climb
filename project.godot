@@ -11,7 +11,11 @@ config_version=5
 [application]
 
 config/name="Fish Climb"
+<<<<<<< HEAD
 config/version="main.148.0"
+=======
+config/version="main.151.0"
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 run/main_scene="uid://cd16ous8alsgl"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="uid://cxwvbsaib3hsw"
@@ -122,5 +126,6 @@ common/physics_interpolation=true
 [rendering]
 
 driver/threads/thread_model=2
+textures/vram_compression/import_etc2_astc=true
 textures/webp_compression/compression_method=4
 2d/shadow_atlas/size=128

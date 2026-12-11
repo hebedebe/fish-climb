@@ -5,6 +5,7 @@ class_name SquishButton extends Button
 func _ready() -> void:
 	button_down.connect(on_button_down)
 	button_up.connect(on_button_up)
+	
 	offset_transform_enabled = true
 	
 func on_button_down() -> void:

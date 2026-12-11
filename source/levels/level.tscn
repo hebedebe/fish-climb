@@ -575,9 +575,16 @@ script = ExtResource("22_x0ggs")
 [sub_resource type="Curve2D" id="Curve2D_pm7mp"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(212.28784, 85.92603, -212.28784, -85.92603, -251.9, 526.2, 202.1789, 141.52522, -202.1789, -141.52522, -651.9, 320.2, -35.381306, 166.79759, 35.381306, -166.79759, -954.9, -326.8, -106.14392, -30.326836, 106.14392, 30.326836, -656.9, -614.8, -116.25287, -70.76261, 116.25287, 70.76261, -241.9, 87.19997, -131.41629, 80.87156, 131.41629, -80.87156, 278.1, 82.19997, -116.25287, 65.708145, 116.25287, -65.708145, 703.1, -443.8, -55.599197, -146.5797, 55.599197, 146.5797, 1067.1, -508.8, 106.14392, -90.98051, -106.14392, 90.98051, 546.1, 360.2, 166.79759, -50.544724, -166.79759, 50.544724, 163.1, 518.2)
+"points": PackedVector2Array(212.28784, 85.92603, -212.28784, -85.92603, 266.00003, 522.1994, 165.08836, 161.49704, -165.08836, -161.49704, -92.00002, 323.20016, -35.381306, 166.79759, 35.381306, -166.79759, -395, -323.79984, -106.14392, -30.326836, 106.14392, 30.326836, -97.00002, -611.7998, -224.67133, -99.293785, 224.67133, 99.293785, 318.00003, 90.20011)
 }
-point_count = 10
+point_count = 5
+
+[sub_resource type="Curve2D" id="Curve2D_a7654"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(39.943645, -59.915466, -39.943645, 59.915466, -347.66666, 105.222244, 0, 0, 0, 0, -338.66666, 533.2222, -82.74041, 31.384293, 82.74041, -31.384293, -144.66666, 508.22223, -48.503, 37.090527, 48.503, -37.090527, 66.33334, 368.22223, -22.82494, 65.621704, 22.82494, -65.621704, 303.3333, 17.222246, 22.82494, 62.768585, -22.82494, -62.768585, 354.3333, -444.77777, 62.768585, 14.265587, -62.768585, -14.265587, 220.33334, -547.7778, 77.03417, -65.621704, -77.03417, 65.621704, 20.333336, -439.77777, 108.418465, -97.006, -108.418465, 97.006, -133.66666, -99.77779)
+}
+point_count = 9
 
 [sub_resource type="Resource" id="Resource_hon24"]
 script = ExtResource("22_x0ggs")
@@ -595,23 +602,30 @@ script = ExtResource("22_x0ggs")
 [sub_resource type="Curve2D" id="Curve2D_qucvi"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(177.29529, 226.54398, -177.29529, -226.54398, 3754.6365, -800.1818, 196.99477, -118.19685, -196.99477, 118.19685, 2258.6365, -725.1818, 187.14502, -98.49738, -187.14502, 98.49738, 1824.6364, -158.18184, 118.19685, 39.398952, -118.19685, -39.398952, -1295.3636, 59.818176, 128.0466, 147.74608, -128.0466, -147.74608, -1770.3636, -227.18184, 167.44554, 78.797905, -167.44554, -78.797905, -2213.3635, -729.1818, 128.0466, -68.948166, -128.0466, 68.948166, -2942.3635, -690.1818, -137.89633, -157.59581, 137.89633, 157.59581, -2755.3635, 373.8182, -216.69424, -59.098427, 216.69424, 59.098427, -1369.3636, 1293.8182, -866.777, 206.8445, 866.777, -206.8445, 1165.6364, 1131.8182, -285.6424, 334.89108, 285.6424, -334.89108, 3342.6365, 470.8182)
+"points": PackedVector2Array(177.29529, 226.54398, -177.29529, -226.54398, 2864.727, -864.90894, 196.99477, -118.19685, -196.99477, 118.19685, 2458.7273, -792.9091, 187.14502, -98.49738, -187.14502, 98.49738, 2024.7272, -225.90912, 118.19685, 39.398952, -118.19685, -39.398952, -1095.2728, -7.909096, 128.0466, 147.74608, -128.0466, -147.74608, -1570.2728, -294.90912, 167.44554, 78.797905, -167.44554, -78.797905, -2013.2727, -796.9091, 128.0466, -68.948166, -128.0466, 68.948166, -2742.2727, -757.9091, -137.89633, -157.59581, 137.89633, 157.59581, -2555.2727, 306.09094, -216.69424, -59.098427, 216.69424, 59.098427, -1169.2728, 1226.091, -866.777, 206.8445, 866.777, -206.8445, 1365.7272, 1064.091, -285.6424, 334.89108, 285.6424, -334.89108, 2431.7266, 1145.0916)
 }
 point_count = 11
 
 [sub_resource type="Curve2D" id="Curve2D_qygm0"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(144.99544, 86.3068, -144.99544, -86.3068, -700.1619, -282.99323, 31.07045, 72.49772, -31.07045, -72.49772, -1115.162, -1454.9932, -41.427265, 27.618177, 41.427265, -27.618177, -1546.162, -2163.9932, -17.26136, -55.236355, 17.26136, 55.236355, 280.838, -1751.9932, -27.618177, -44.87954, 27.618177, 44.87954, 214.83804, -1372.9932, -3.4522722, -34.52272, 3.4522722, 34.52272, 324.838, -1299.9932, -10.356816, -44.87954, 10.356816, 44.87954, 256.838, -730.9932, 13.809089, -10.356816, -13.809089, 10.356816, 434.838, -373.99323, 48.33181, -17.26136, -48.33181, 17.26136, 252.83804, -335.99323, -10.356816, -37.974995, 10.356816, 37.974995, 149.83804, 538.0068, 0, -10.356816, 0, 10.356816, 411.838, 708.0068, 31.07045, -27.618177, -31.07045, 27.618177, 248.75308, 719.8837, -20.713633, -48.33181, 20.713633, 48.33181, 221.83804, 1354.0068, 6.9045444, -10.356816, -6.9045444, 10.356816, 377.838, 1445.0068, 41.427265, -34.52272, -41.427265, 34.52272, 183.83804, 1495.0068, 51.784084, 0, -51.784084, 0, 129.83804, 1883.0068, 31.07045, 65.59317, -31.07045, -65.59317, 6.838032, 1556.0068, 134.63861, 117.37725, -134.63861, -117.37725, -134.16129, 69.007744)
+"points": PackedVector2Array(144.99544, 86.3068, -144.99544, -86.3068, -700.1619, -282.99335, 31.07045, 72.49772, -31.07045, -72.49772, -1115.162, -1454.9933, -41.427265, 27.618177, 41.427265, -27.618177, -1546.162, -2163.9932, -17.26136, -55.236355, 17.26136, 55.236355, 280.83798, -1751.9933, -27.618177, -44.87954, 27.618177, 44.87954, 214.83801, -1372.9933, -3.4522722, -34.52272, 3.4522722, 34.52272, 324.83798, -1299.9933, -10.356816, -44.87954, 10.356816, 44.87954, 256.83798, -730.99335, 13.809089, -10.356816, -13.809089, 10.356816, 434.83798, -373.99335, 48.33181, -17.26136, -48.33181, 17.26136, 252.83801, -335.99335, -10.356816, -37.974995, 10.356816, 37.974995, 149.83801, 538.00665, 0, -10.356816, 0, 10.356816, 411.83798, 708.00665, 31.07045, -27.618177, -31.07045, 27.618177, 248.75305, 719.8836, -20.713633, -48.33181, 20.713633, 48.33181, 221.83801, 1354.0067, 6.9045444, -10.356816, -6.9045444, 10.356816, 377.83798, 1445.0067, 41.427265, -34.52272, -41.427265, 34.52272, 183.83801, 1495.0067, 51.784084, 0, -51.784084, 0, 129.83801, 1883.0067, 31.07045, 65.59317, -31.07045, -65.59317, 6.838006, 1556.0067, 134.63861, 117.37725, -134.63861, -117.37725, -134.16098, 69.00815)
 }
 point_count = 18
 
 [sub_resource type="Curve2D" id="Curve2D_yu8j2"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(83.398796, 11.11984, -83.398796, -11.11984, -235.92308, 1404.4615, 33.35952, 50.03928, -33.35952, -50.03928, -279.92307, 1088.4615, 0, 0, 0, 0, -429.92307, 1043.4615, -50.03928, 72.27896, 50.03928, -72.27896, -224.92308, 926.4616, 11.11984, 50.03928, -11.11984, -50.03928, -190.92308, 265.46158, 5.55992, 83.398796, -5.55992, -83.398796, -351.92307, 81.46158, -33.35952, 94.51864, 33.35952, -94.51864, -174.92308, -90.53842, 33.35952, 61.15912, -33.35952, -61.15912, -85.92308, -891.5384, 22.23968, 66.71904, -22.23968, -66.71904, -218.92308, -985.5384, -50.03928, 22.23968, 50.03928, -22.23968, -51.923088, -1202.5385, -44.47936, -16.67976, 44.47936, 16.67976, 787.0769, -1819.5385, 0, -138.998, 0, 138.998, 1154.0769, -1119.5385, 91.55246, -69.299484, -91.55246, 69.299484, 304.07693, 1299.4615)
+"points": PackedVector2Array(83.398796, 11.11984, -83.398796, -11.11984, -235.92308, 1404.4615, 33.35952, 50.03928, -33.35952, -50.03928, -279.92307, 1088.4615, 0, 0, 0, 0, -429.92307, 1043.4615, -50.03928, 72.27896, 50.03928, -72.27896, -224.92308, 926.4616, 11.11984, 50.03928, -11.11984, -50.03928, -190.92308, 265.46158, 5.55992, 83.398796, -5.55992, -83.398796, -351.92307, 81.46158, -33.35952, 94.51864, 33.35952, -94.51864, -174.92308, -90.53842, 33.35952, 61.15912, -33.35952, -61.15912, -85.92308, -891.5384, 22.23968, 66.71904, -22.23968, -66.71904, -218.92308, -985.5384, -50.03928, 22.23968, 50.03928, -22.23968, -51.923096, -1202.5385, -44.47936, -16.67976, 44.47936, 16.67976, 787.0769, -1819.5385, 0, -138.998, 0, 138.998, 1154.0769, -1119.5385, 91.55246, -69.299484, -91.55246, 69.299484, 304.07693, 1299.4615)
 }
 point_count = 13
+
+[sub_resource type="Curve2D" id="Curve2D_3i1lg"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(84.73758, 37.661148, -84.73758, -37.661148, -360.33322, -197.99991, -50.214867, -50.214867, 50.214867, 50.214867, 234.6668, -191.99991, 69.04544, 28.245863, -69.04544, -28.245863, 125.66642, 389.99982)
+}
+point_count = 3
 
 [sub_resource type="Resource" id="Resource_kloy6"]
 script = ExtResource("22_x0ggs")
@@ -632,21 +646,21 @@ script = ExtResource("22_x0ggs")
 [sub_resource type="Curve2D" id="Curve2D_3qkds"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(-26.862919, -107.451675, 26.862919, 107.451675, 923.4286, 292.85715, 44.771534, -44.771534, -44.771534, 44.771534, 843.4286, 561.8571, 44.771534, 26.862919, -44.771534, -26.862919, -526.5714, 498.85715, -152.2232, 35.817226, 152.2232, -35.817226, -688.5714, -772.1429, -143.2689, -107.451675, 143.2689, 107.451675, -428.57144, -343.14285, -107.451675, -80.58876, 107.451675, 80.58876, -106.57145, -316.14285, -170.13182, -71.634445, 170.13182, 71.634445, -16.571451, 77.857155)
+"points": PackedVector2Array(-26.862919, -107.451675, 26.862919, 107.451675, 923.4286, 292.85715, 44.771534, -44.771534, -44.771534, 44.771534, 843.4286, 561.8571, 44.771534, 26.862919, -44.771534, -26.862919, -526.5714, 498.85715, -152.2232, 35.817226, 152.2232, -35.817226, -688.5714, -772.1429, -143.2689, -107.451675, 143.2689, 107.451675, -428.57144, -343.14285, -107.451675, -80.58876, 107.451675, 80.58876, -106.57145, -316.14285, -170.13182, -71.634445, 170.13182, 71.634445, -16.571445, 77.857155)
 }
 point_count = 7
 
 [sub_resource type="Curve2D" id="Curve2D_sllqb"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(-34.898827, -157.04472, 34.898827, 157.04472, 884.83673, 940.6326, 628.1789, 296.64, -628.1789, -296.64, -684.5918, 861.9184, -331.53885, 610.7295, 331.53885, -610.7295, -1870.5918, -970.0816, 17.449413, -331.53885, -17.449413, 331.53885, 447.8367, -1010.3674, 104.69648, -226.84238, -104.69648, 226.84238, 30.836708, -647.3674, -52.34824, 0, 52.34824, 0, 97.83671, 234.63268, -331.53885, -383.8871, 331.53885, 383.8871, 1093.8367, 590.6326)
+"points": PackedVector2Array(-34.898827, -157.04472, 34.898827, 157.04472, 884.8368, 940.6326, 628.1789, 296.64, -628.1789, -296.64, -684.59174, 861.9184, -331.53885, 610.7295, 331.53885, -610.7295, -1870.5918, -970.0816, 17.449413, -331.53885, -17.449413, 331.53885, 447.83673, -1010.3674, 104.69648, -226.84238, -104.69648, 226.84238, 30.836742, -647.3674, -52.34824, 0, 52.34824, 0, 97.83675, 234.63261, -331.53885, -383.8871, 331.53885, 383.8871, 1093.8367, 590.6326)
 }
 point_count = 7
 
 [sub_resource type="Curve2D" id="Curve2D_f1a0d"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(-189.03728, 111.198395, 189.03728, -111.198395, -1050.0005, -301.42923, -133.43808, -83.398796, 133.43808, 83.398796, 1103.9995, -407.42923, 55.599197, -55.599197, -55.599197, 55.599197, 1272.9995, 205.57079, 138.998, -22.23968, -138.998, 22.23968, 343.9995, -48.42922, 111.198395, 0, -111.198395, 0, 90.999535, 352.57077, 44.47936, 0, -44.47936, 0, -501.0005, -48.42922, 88.95872, 100.07856, -88.95872, -100.07856, -1260.9963, 247.5755)
+"points": PackedVector2Array(-189.03728, 111.198395, 189.03728, -111.198395, -1050.0001, -301.42914, -133.43808, -83.398796, 133.43808, 83.398796, 1103.9999, -407.42914, 55.599197, -55.599197, -55.599197, 55.599197, 1272.9999, 205.57088, 138.998, -22.23968, -138.998, 22.23968, 343.9998, -48.429134, 111.198395, 0, -111.198395, 0, 90.99981, 352.57086, 44.47936, 0, -44.47936, 0, -501.0002, -48.429134, 88.95872, 100.07856, -88.95872, -100.07856, -1260.9984, 247.57497)
 }
 point_count = 7
 
@@ -659,14 +673,14 @@ script = ExtResource("22_x0ggs")
 [sub_resource type="Curve2D" id="Curve2D_1dme8"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(66.60228, -125.804306, -66.60228, 125.804306, -1240.5714, -1050.2858, -170.20583, -192.40659, 170.20583, 192.40659, -874.5714, -719.2857, -81.40279, -177.60608, 81.40279, 177.60608, -586.5714, -70.28571, -281.20963, -162.80557, 281.20963, 162.80557, -110.57143, 795.7143, -192.40659, 44.40152, 192.40659, -44.40152, 1288.4286, 1097.7142, -14.800507, 185.00633, 14.800507, -185.00633, 1749.4286, 924.7143, 421.81445, 207.20709, -421.81445, -207.20709, -225.57115, -978.2856)
+"points": PackedVector2Array(66.60228, -125.804306, -66.60228, 125.804306, -1240.5714, -1050.2858, -170.20583, -192.40659, 170.20583, 192.40659, -874.5714, -719.2857, -81.40279, -177.60608, 81.40279, 177.60608, -586.5714, -70.2857, -281.20963, -162.80557, 281.20963, 162.80557, -110.57145, 795.7143, -192.40659, 44.40152, 192.40659, -44.40152, 1288.4286, 1097.7142, -14.800507, 185.00633, 14.800507, -185.00633, 1749.4286, 924.7143, 421.81445, 207.20709, -421.81445, -207.20709, -225.57088, -978.2854)
 }
 point_count = 7
 
 [sub_resource type="Curve2D" id="Curve2D_ogdwf"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -736.8, -214.8, 0, 0, 0, 0, -919.8, 73.2, 0, 0, 0, 0, -395.8, 270.2, 0, 0, 0, 0, 1439.2, 152.2, 0, 0, 0, 0, 613.20013, -280.79993)
+"points": PackedVector2Array(0, 0, 0, 0, -736.80005, -214.80002, 0, 0, 0, 0, -919.80005, 73.19998, 0, 0, 0, 0, -395.80002, 270.2, 0, 0, 0, 0, 1439.2, 152.19998, 0, 0, 0, 0, 613.2002, -280.79987)
 }
 point_count = 5
 
@@ -1675,21 +1689,34 @@ shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment15" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1225184091]
+<<<<<<< HEAD
 position = Vector2(-440.1, -16970.2)
 rect = Rect2(-970.3313, -624.8008, 2047.4313, 1161)
 show_rect = false
+=======
+position = Vector2(-373.66663, -16974.71)
+rect = Rect2(-1035.2433, -620.28906, 2030.7803, 1162)
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_m5nn3")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain29" type="Path2D" parent="Level/LevelSegment15" unique_id=110513820]
 texture_filter = 4
-position = Vector2(6.1035157e-06, 1.2207031e-05)
+position = Vector2(-626.3334, 1.511592)
 curve = SubResource("Curve2D_pm7mp")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
 shadow_colour = null
 shadow_offset = null
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment15" unique_id=244920876]
+texture_filter = 4
+position = Vector2(626.3334, -1.5113086)
+curve = SubResource("Curve2D_a7654")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("5_f1a0d")
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment16" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1232772370]
@@ -1712,16 +1739,21 @@ shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment18" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1025111760]
+<<<<<<< HEAD
 position = Vector2(-7579.1836, -26507.43)
 rect = Rect2(-2816.0088, -3125.5703, 6761.1924, 6193.2754)
 show_rect = false
+=======
+position = Vector2(-6580.077, -26242.89)
+rect = Rect2(-3815.1152, -3390.1094, 7271.0547, 6193.2754)
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_w23gn")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain33" type="Path2D" parent="Level/LevelSegment18" unique_id=206790092]
 texture_filter = 4
-position = Vector2(180.54742, 1733.6113)
+position = Vector2(-1018.64984, 1536.7996)
 curve = SubResource("Curve2D_qucvi")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
@@ -1731,7 +1763,7 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain35" type="Path2D" parent="Level/LevelSegment18" unique_id=524799175]
 texture_filter = 4
-position = Vector2(-688.6545, -951.5771)
+position = Vector2(-1687.761, -1216.1161)
 curve = SubResource("Curve2D_qygm0")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
@@ -1741,12 +1773,20 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain37" type="Path2D" parent="Level/LevelSegment18" unique_id=1779046388]
 texture_filter = 4
-position = Vector2(508.10666, -782.0319)
+position = Vector2(-490.99976, -1046.571)
 curve = SubResource("Curve2D_yu8j2")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 shadow_colour = null
 shadow_offset = null
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment18" unique_id=1098199129]
+texture_filter = 4
+position = Vector2(3197.4102, 725.8905)
+curve = SubResource("Curve2D_3i1lg")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("5_f1a0d")
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment17" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1312307764]
@@ -1790,31 +1830,49 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 [node name="LevelSegment20" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=334138711]
 position = Vector2(-12690.755, -31604.354)
 rect = Rect2(-4074.3154, -2183.5254, 6584.885, 4313.992)
+<<<<<<< HEAD
 show_rect = false
+=======
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_qfjj5")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain36" type="Path2D" parent="Level/LevelSegment20" unique_id=1008865807]
 texture_filter = 4
+<<<<<<< HEAD
 position = Vector2(910.3263, 1545.4963)
 curve = SubResource("Curve2D_3qkds")
 script = ExtResource("3_yu8j2")
 shadow_colour = null
 shadow_offset = null
+=======
+position = Vector2(910.32635, 1545.4963)
+curve = SubResource("Curve2D_3qkds")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("5_f1a0d")
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment20" unique_id=1603126513]
 texture_filter = 4
+<<<<<<< HEAD
 position = Vector2(-2122.0818, 185.72084)
 curve = SubResource("Curve2D_sllqb")
 script = ExtResource("3_yu8j2")
 shadow_colour = null
 shadow_offset = null
+=======
+position = Vector2(-2122.0818, 185.72087)
+curve = SubResource("Curve2D_sllqb")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("5_f1a0d")
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain2" type="Path2D" parent="Level/LevelSegment20" unique_id=1083096218]
 texture_filter = 4
+<<<<<<< HEAD
 position = Vector2(1211.7554, -1731.2174)
 curve = SubResource("Curve2D_f1a0d")
 script = ExtResource("3_yu8j2")
@@ -1826,10 +1884,22 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 position = Vector2(-5636.7407, -30912.814)
 rect = Rect2(-3346.2593, -5135.1855, 5288, 5145.1855)
 show_rect = false
+=======
+position = Vector2(1211.755, -1731.2173)
+curve = SubResource("Curve2D_f1a0d")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("5_f1a0d")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="LevelSegment22" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=486940990]
+position = Vector2(-5636.7407, -30912.814)
+rect = Rect2(-3346.2593, -5135.1855, 5288, 5145.1855)
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_pekiw")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
+<<<<<<< HEAD
 [node name="HangingPlatform3" parent="Level/LevelSegment21" unique_id=1306662845 instance=ExtResource("21_grxpw")]
 position = Vector2(-2627.2593, -2895.1855)
 
@@ -1843,10 +1913,25 @@ position = Vector2(1222.7407, -4351.1855)
 position = Vector2(124.18579, -34656.457)
 rect = Rect2(-3373.1858, -1186.543, 6945, 2174.4492)
 show_rect = false
+=======
+[node name="HangingPlatform3" parent="Level/LevelSegment22" unique_id=1306662845 instance=ExtResource("21_grxpw")]
+position = Vector2(-2627.2593, -2895.1855)
+
+[node name="HangingPlatform4" parent="Level/LevelSegment22" unique_id=2001015356 instance=ExtResource("21_grxpw")]
+position = Vector2(-709.2593, -3616.1855)
+
+[node name="HangingPlatform5" parent="Level/LevelSegment22" unique_id=356091534 instance=ExtResource("21_grxpw")]
+position = Vector2(1222.7407, -4351.1855)
+
+[node name="LevelSegment21" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=988424601]
+position = Vector2(124.18579, -34656.457)
+rect = Rect2(-3373.1858, -1186.543, 6945, 2174.4492)
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_thbe1")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
+<<<<<<< HEAD
 [node name="CurvedTerrain3" type="Path2D" parent="Level/LevelSegment22" unique_id=795036150]
 process_mode = 4
 texture_filter = 4
@@ -1865,6 +1950,22 @@ curve = SubResource("Curve2D_ogdwf")
 script = ExtResource("3_yu8j2")
 shadow_colour = null
 shadow_offset = null
+=======
+[node name="CurvedTerrain3" type="Path2D" parent="Level/LevelSegment21" unique_id=795036150]
+texture_filter = 4
+position = Vector2(-2122.6143, -126.25783)
+curve = SubResource("Curve2D_1dme8")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("1_oiyxd")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain4" type="Path2D" parent="Level/LevelSegment21" unique_id=639250280]
+texture_filter = 4
+position = Vector2(1772.8142, 207.45705)
+curve = SubResource("Curve2D_ogdwf")
+script = ExtResource("3_yu8j2")
+fill_texture = ExtResource("4_sllqb")
+>>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="PostProcess" parent="." unique_id=1121221467 instance=ExtResource("22_m5nn3")]
@@ -1872,4 +1973,4 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 [node name="GameOverlay" parent="." unique_id=657389411 instance=ExtResource("25_kloy6")]
 
 [node name="Player" parent="." unique_id=1896629207 instance=ExtResource("26_uvro3")]
-position = Vector2(60, 147)
+position = Vector2(-10976, -34020)

@@ -4,6 +4,10 @@
 [ext_resource type="Script" uid="uid://c610jdqhl0ug7" path="res://source/contained/pause_menu/scripts/pause_menu_button_canvas_layer.gd" id="1_sq6gv"]
 [ext_resource type="Texture2D" uid="uid://bn7rttny6ato7" path="res://source/contained/pause_menu/textures/menu_icon.png" id="2_mnkrb"]
 [ext_resource type="Script" uid="uid://cyjtknpb1gdbx" path="res://source/contained/pause_menu/scripts/pause_menu_button.gd" id="3_sq6gv"]
+[ext_resource type="Script" uid="uid://c7wh5eose61tk" path="res://source/contained/ui/scripts/control_hover.gd" id="5_eygin"]
+[ext_resource type="Script" uid="uid://dmtv6vw6acjpk" path="res://source/contained/ui/scripts/control_effect_manager.gd" id="6_fwqit"]
+[ext_resource type="AudioStream" uid="uid://chxkakk7n5kty" path="res://source/common/sounds/tick.mp3" id="7_xv2gy"]
+[ext_resource type="AudioStream" uid="uid://bf4xk61uuey88" path="res://source/common/sounds/fish_slap.mp3" id="8_al1ia"]
 
 [node name="PauseMenuButton" type="Node" unique_id=1996901767]
 
@@ -34,3 +38,21 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_mnkrb")
 stretch_mode = 5
+
+[node name="ControlHover" type="Control" parent="CanvasLayer/MenuButton" unique_id=263011453]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("5_eygin")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
+[node name="ButtonEffectManager2" type="Control" parent="CanvasLayer/MenuButton" unique_id=378712286]
+physics_interpolation_mode = 0
+anchors_preset = 0
+mouse_filter = 2
+script = ExtResource("6_fwqit")
+hover_sound = ExtResource("7_xv2gy")
+hover_sound_volume = -15.0
+pressed_sound = ExtResource("8_al1ia")
+pressed_sound_volume = -5.0
+metadata/_custom_type_script = "uid://dmtv6vw6acjpk"

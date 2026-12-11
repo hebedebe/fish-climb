@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://dmtv6vw6acjpk" path="res://source/contained/ui/scripts/control_effect_manager.gd" id="5_thjcu"]
 [ext_resource type="AudioStream" uid="uid://chxkakk7n5kty" path="res://source/common/sounds/tick.mp3" id="6_b2h01"]
 [ext_resource type="AudioStream" uid="uid://bf4xk61uuey88" path="res://source/common/sounds/fish_slap.mp3" id="7_3iajn"]
+[ext_resource type="Script" uid="uid://c7wh5eose61tk" path="res://source/contained/ui/scripts/control_hover.gd" id="8_b2h01"]
 
 [node name="MainMenu" type="Node" unique_id=1926008921]
 script = ExtResource("1_6guge")
@@ -71,6 +72,13 @@ pressed_sound = ExtResource("7_3iajn")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
+[node name="ControlHover" type="Control" parent="Canvas/Control/CenterContainer/Buttons/PlayButton" unique_id=1499853915]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_b2h01")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
 [node name="SettingsButton" type="Button" parent="Canvas/Control/CenterContainer/Buttons" unique_id=806372027]
 layout_mode = 2
 theme = ExtResource("2_8upjd")
@@ -88,6 +96,13 @@ hover_sound_volume = -15.0
 pressed_sound = ExtResource("7_3iajn")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
+[node name="ControlHover" type="Control" parent="Canvas/Control/CenterContainer/Buttons/SettingsButton" unique_id=225757705]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_b2h01")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
 
 [node name="CreditsButton" type="Button" parent="Canvas/Control/CenterContainer/Buttons" unique_id=1601742286]
 layout_mode = 2
@@ -107,6 +122,13 @@ pressed_sound = ExtResource("7_3iajn")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
 
+[node name="ControlHover" type="Control" parent="Canvas/Control/CenterContainer/Buttons/CreditsButton" unique_id=749003720]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_b2h01")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
 [node name="QuitButton" type="Button" parent="Canvas/Control/CenterContainer/Buttons" unique_id=111102554]
 layout_mode = 2
 theme = ExtResource("2_8upjd")
@@ -123,5 +145,12 @@ hover_sound_volume = -15.0
 pressed_sound = ExtResource("7_3iajn")
 pressed_sound_volume = -5.0
 metadata/_custom_type_script = "uid://dmtv6vw6acjpk"
+
+[node name="ControlHover" type="Control" parent="Canvas/Control/CenterContainer/Buttons/QuitButton" unique_id=141821137]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("8_b2h01")
+metadata/_custom_type_script = "uid://c7wh5eose61tk"
 
 [connection signal="pressed" from="Canvas/Control/CenterContainer/Buttons/PlayButton" to="." method="play"]
