@@ -5,13 +5,7 @@ class_name LevelSegment extends VisibleOnScreenNotifier2D
 const SAVE_PATH = "user://data/level_segments/"
 const AUTO_LOAD_ASYNC = true
 
-#@export_group("Tool Buttons")
-#@export_tool_button("Pack contained scene") var pack_action = pack_contents
-#@export_tool_button("Unpack contained scene") var unpack_action = unpack_contents
-#@export_tool_button("Generate bounds") var generate_bounds_action = update_rect
-#@export_tool_button("Update child nodes") var update_child_nodes_action := update_contained_scene_node
-@export_tool_button("Visualise bounds") var visualise_bounds_action := visualise_bounds
-@export_tool_button("Update position") var update_position_action := update_position
+@export_tool_button("Update rect") var update_rect_action := update_rect_button
 
 @export_group("Data")
 @export var segment_data: LevelSegmentData: 
@@ -152,10 +146,6 @@ func update_rect() -> void:
 	rect.size = bottom_right_corner - top_left_corner
 	rect = rect.grow(padding)
 
-func visualise_bounds() -> void:
-	#update_contained_scene_node()
-	update_rect()
-
 func update_position() -> void:
 	var position_total := Vector2.ZERO
 	
@@ -172,3 +162,11 @@ func update_position() -> void:
 	
 	for child in get_children():
 		child.position += offset
+	
+func update_rect_button():
+	update_position()
+	update_rect()
+	if !show_rect:
+		show_rect = true
+		await get_tree().create_timer(0.5).timeout
+		show_rect = false
