@@ -48,11 +48,33 @@ extends BoundedPath2D
 	set(value):
 		generate_collision = value
 		editor_generate_terrain()
+		update_collision_visibility()
 		
 @export var bake_interval: float = 100.0:
 	set(value):
 		bake_interval = value
 		update_curve()
+
+@export_subgroup("Shadow")
+@export var shadow: bool = true:
+	set(value):
+		shadow = value
+		update_shadow()
+		
+@export var shadow_colour: Color = Color(0.0, 0.0, 0.0, 0.753):
+	set(value):
+		shadow_colour = value
+		update_shadow()
+
+@export var shadow_offset: Vector2 = Vector2(25,25):
+	set(value):
+		shadow_offset = value
+		update_shadow()
+
+@export var shadow_z_index: int = -1:
+	set(value):
+		shadow_z_index = value
+		update_shadow()
 
 @export_group("Debug")
 @export var visible_collision: bool = true:
@@ -61,6 +83,7 @@ extends BoundedPath2D
 			update_collision_visibility()
 
 var polygon2d: Polygon2D
+var shadow_polygon2d: Polygon2D
 var line2d: Line2D
 var collision_polygon2d: CollisionPolygon2D
 var static_body: StaticBody2D
@@ -80,6 +103,9 @@ func create_child_nodes() -> void:
 	polygon2d = Polygon2D.new()
 	polygon2d.texture_repeat = CanvasItem.TEXTURE_REPEAT_ENABLED
 	add_child(polygon2d, false, InternalMode.INTERNAL_MODE_BACK)
+	
+	shadow_polygon2d = Polygon2D.new()
+	add_child(shadow_polygon2d, false, InternalMode.INTERNAL_MODE_BACK)
 	
 	line2d = Line2D.new()
 	line2d.texture_repeat = CanvasItem.TEXTURE_REPEAT_ENABLED
@@ -115,6 +141,10 @@ func _generate_terrain() -> void:
 		polygon2d.polygon = points
 		update_fill()
 	
+	if shadow_polygon2d:
+		shadow_polygon2d.polygon = points
+		update_shadow()
+		
 	if line2d:
 		line2d.points = points
 		update_edge()
@@ -125,7 +155,7 @@ func _generate_terrain() -> void:
 
 func update_collision_visibility() -> void:
 	if collision_polygon2d:
-		collision_polygon2d.visible = visible_collision
+		collision_polygon2d.visible = visible_collision and generate_collision
 
 func update_fill():
 	if polygon2d:
@@ -168,3 +198,10 @@ func update_node_location() -> void:
 func get_rect() -> Rect2:
 	update_node_location()
 	return super.get_rect()
+
+func update_shadow():
+	if shadow_polygon2d:
+		shadow_polygon2d.visible = shadow
+		shadow_polygon2d.color = shadow_colour
+		shadow_polygon2d.set_offset(shadow_offset)
+		shadow_polygon2d.z_index = shadow_z_index
