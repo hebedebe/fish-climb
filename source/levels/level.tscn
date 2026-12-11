@@ -710,8 +710,6 @@ edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -725,8 +723,6 @@ edge_visible = false
 fill_texture = ExtResource("5_f1a0d")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -749,8 +745,6 @@ fill_texture = ExtResource("4_sllqb")
 generate_collision = false
 bake_interval = 150.0
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -764,8 +758,6 @@ edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -788,8 +780,6 @@ fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -803,8 +793,6 @@ edge_visible = false
 fill_texture = ExtResource("1_oiyxd")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -826,8 +814,6 @@ edge_visible = false
 fill_texture = ExtResource("5_f1a0d")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -841,8 +827,6 @@ edge_visible = false
 fill_texture = ExtResource("1_oiyxd")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -864,8 +848,6 @@ edge_visible = false
 fill_texture = ExtResource("5_f1a0d")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -887,8 +869,6 @@ edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
 shadow = false
-shadow_colour = null
-shadow_offset = null
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -1235,8 +1215,6 @@ curve = SubResource("Curve2D_werwd")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain26" type="Path2D" parent="Level/LevelSegment10" unique_id=1746834857]
@@ -1246,8 +1224,6 @@ curve = SubResource("Curve2D_80cyg")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 bake_interval = 200.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain25" type="Path2D" parent="Level/LevelSegment10" unique_id=1717303497]
@@ -1257,8 +1233,6 @@ curve = SubResource("Curve2D_of21v")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="Rock3" parent="Level/LevelSegment10" unique_id=1054101782 instance=ExtResource("20_su2an")]
@@ -1294,8 +1268,6 @@ curve = SubResource("Curve2D_xag4j")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain15" type="Path2D" parent="Level/LevelSegment4" unique_id=18946431]
@@ -1304,8 +1276,6 @@ position = Vector2(1342.1001, -121.471466)
 curve = SubResource("Curve2D_68kkm")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=523558051]
@@ -1323,8 +1293,6 @@ curve = SubResource("Curve2D_x25rp")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain3" type="Path2D" parent="Level/LevelSegment" unique_id=2001613194]
@@ -1334,8 +1302,6 @@ curve = SubResource("Curve2D_ur00s")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment" unique_id=1555587327]
@@ -1346,8 +1312,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 200.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain27" type="Path2D" parent="Level/LevelSegment" unique_id=173743215]
@@ -1356,8 +1320,6 @@ position = Vector2(-244.79456, 2027.2494)
 curve = SubResource("Curve2D_mca5t")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment9" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=718892214]
@@ -1373,8 +1335,6 @@ texture_filter = 4
 curve = SubResource("Curve2D_t4k87")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment2" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=438424187]
@@ -1392,8 +1352,6 @@ curve = SubResource("Curve2D_4n8tn")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain5" type="Path2D" parent="Level/LevelSegment2" unique_id=112629446]
@@ -1403,8 +1361,6 @@ curve = SubResource("Curve2D_ly3hx")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain6" type="Path2D" parent="Level/LevelSegment2" unique_id=1929418860]
@@ -1415,8 +1371,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain7" type="Path2D" parent="Level/LevelSegment2" unique_id=1707136756]
@@ -1425,8 +1379,6 @@ position = Vector2(-2810.9148, -432.78564)
 curve = SubResource("Curve2D_paa45")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain8" type="Path2D" parent="Level/LevelSegment2" unique_id=257689536]
@@ -1435,8 +1387,6 @@ position = Vector2(-1163.3792, -736.5947)
 curve = SubResource("Curve2D_axl34")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain9" type="Path2D" parent="Level/LevelSegment2" unique_id=89483601]
@@ -1446,8 +1396,6 @@ curve = SubResource("Curve2D_8hjdj")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain10" type="Path2D" parent="Level/LevelSegment2" unique_id=2017458858]
@@ -1457,8 +1405,6 @@ curve = SubResource("Curve2D_0vv12")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment8" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=925859660]
@@ -1477,8 +1423,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 300.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment11" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1710903031]
@@ -1496,8 +1440,6 @@ curve = SubResource("Curve2D_ia6v6")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 300.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="Rock13" parent="Level/LevelSegment11" unique_id=91406416 instance=ExtResource("20_su2an")]
@@ -1521,8 +1463,6 @@ curve = SubResource("Curve2D_vr6yy")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain17" type="Path2D" parent="Level/LevelSegment5" unique_id=785535272]
@@ -1531,8 +1471,6 @@ position = Vector2(950.2246, 1298.4746)
 curve = SubResource("Curve2D_ra35m")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain19" type="Path2D" parent="Level/LevelSegment5" unique_id=714590948]
@@ -1542,8 +1480,6 @@ curve = SubResource("Curve2D_ec2iw")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain20" type="Path2D" parent="Level/LevelSegment5" unique_id=880334308]
@@ -1553,8 +1489,6 @@ curve = SubResource("Curve2D_ulql8")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment12" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=368555480]
@@ -1571,8 +1505,6 @@ position = Vector2(-2345.4998, -1541.2246)
 curve = SubResource("Curve2D_574oa")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain12" type="Path2D" parent="Level/LevelSegment12" unique_id=1096221640]
@@ -1583,8 +1515,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 300.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment6" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=2093913679]
@@ -1602,8 +1532,6 @@ curve = SubResource("Curve2D_x7oem")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 200.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment3" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1653165206]
@@ -1622,8 +1550,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 200.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment7" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=474165672]
@@ -1642,8 +1568,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 300.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="Rock14" parent="Level/LevelSegment7" unique_id=1759959210 instance=ExtResource("20_su2an")]
@@ -1665,8 +1589,6 @@ script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment14" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1407761024]
@@ -1684,19 +1606,11 @@ curve = SubResource("Curve2D_axqo2")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
 bake_interval = 150.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment15" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1225184091]
-<<<<<<< HEAD
-position = Vector2(-440.1, -16970.2)
-rect = Rect2(-970.3313, -624.8008, 2047.4313, 1161)
-show_rect = false
-=======
 position = Vector2(-373.66663, -16974.71)
 rect = Rect2(-1035.2433, -620.28906, 2030.7803, 1162)
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_m5nn3")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
@@ -1707,8 +1621,6 @@ position = Vector2(-626.3334, 1.511592)
 curve = SubResource("Curve2D_pm7mp")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment15" unique_id=244920876]
@@ -1734,19 +1646,11 @@ curve = SubResource("Curve2D_dcgl2")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("1_oiyxd")
 bake_interval = 200.0
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment18" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1025111760]
-<<<<<<< HEAD
-position = Vector2(-7579.1836, -26507.43)
-rect = Rect2(-2816.0088, -3125.5703, 6761.1924, 6193.2754)
-show_rect = false
-=======
 position = Vector2(-6580.077, -26242.89)
 rect = Rect2(-3815.1152, -3390.1094, 7271.0547, 6193.2754)
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_w23gn")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
@@ -1757,8 +1661,6 @@ position = Vector2(-1018.64984, 1536.7996)
 curve = SubResource("Curve2D_qucvi")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain35" type="Path2D" parent="Level/LevelSegment18" unique_id=524799175]
@@ -1767,8 +1669,6 @@ position = Vector2(-1687.761, -1216.1161)
 curve = SubResource("Curve2D_qygm0")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain37" type="Path2D" parent="Level/LevelSegment18" unique_id=1779046388]
@@ -1777,8 +1677,6 @@ position = Vector2(-490.99976, -1046.571)
 curve = SubResource("Curve2D_yu8j2")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment18" unique_id=1098199129]
@@ -1823,68 +1721,33 @@ position = Vector2(-0.00011189778, 1.3563368e-05)
 curve = SubResource("Curve2D_e5w8k")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
-shadow_colour = null
-shadow_offset = null
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="LevelSegment20" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=334138711]
 position = Vector2(-12690.755, -31604.354)
 rect = Rect2(-4074.3154, -2183.5254, 6584.885, 4313.992)
-<<<<<<< HEAD
-show_rect = false
-=======
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_qfjj5")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
 [node name="CurvedTerrain36" type="Path2D" parent="Level/LevelSegment20" unique_id=1008865807]
 texture_filter = 4
-<<<<<<< HEAD
-position = Vector2(910.3263, 1545.4963)
-curve = SubResource("Curve2D_3qkds")
-script = ExtResource("3_yu8j2")
-shadow_colour = null
-shadow_offset = null
-=======
 position = Vector2(910.32635, 1545.4963)
 curve = SubResource("Curve2D_3qkds")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain" type="Path2D" parent="Level/LevelSegment20" unique_id=1603126513]
 texture_filter = 4
-<<<<<<< HEAD
-position = Vector2(-2122.0818, 185.72084)
-curve = SubResource("Curve2D_sllqb")
-script = ExtResource("3_yu8j2")
-shadow_colour = null
-shadow_offset = null
-=======
 position = Vector2(-2122.0818, 185.72087)
 curve = SubResource("Curve2D_sllqb")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("5_f1a0d")
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain2" type="Path2D" parent="Level/LevelSegment20" unique_id=1083096218]
 texture_filter = 4
-<<<<<<< HEAD
-position = Vector2(1211.7554, -1731.2174)
-curve = SubResource("Curve2D_f1a0d")
-script = ExtResource("3_yu8j2")
-shadow_colour = null
-shadow_offset = null
-metadata/_custom_type_script = "uid://b5go11q4fwls4"
-
-[node name="LevelSegment21" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=1561479041]
-position = Vector2(-5636.7407, -30912.814)
-rect = Rect2(-3346.2593, -5135.1855, 5288, 5145.1855)
-show_rect = false
-=======
 position = Vector2(1211.755, -1731.2173)
 curve = SubResource("Curve2D_f1a0d")
 script = ExtResource("3_yu8j2")
@@ -1894,26 +1757,10 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 [node name="LevelSegment22" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=486940990]
 position = Vector2(-5636.7407, -30912.814)
 rect = Rect2(-3346.2593, -5135.1855, 5288, 5145.1855)
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_pekiw")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
-<<<<<<< HEAD
-[node name="HangingPlatform3" parent="Level/LevelSegment21" unique_id=1306662845 instance=ExtResource("21_grxpw")]
-position = Vector2(-2627.2593, -2895.1855)
-
-[node name="HangingPlatform4" parent="Level/LevelSegment21" unique_id=2001015356 instance=ExtResource("21_grxpw")]
-position = Vector2(-709.2593, -3616.1855)
-
-[node name="HangingPlatform5" parent="Level/LevelSegment21" unique_id=356091534 instance=ExtResource("21_grxpw")]
-position = Vector2(1222.7407, -4351.1855)
-
-[node name="LevelSegment22" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=665611374]
-position = Vector2(124.18579, -34656.457)
-rect = Rect2(-3373.1858, -1186.543, 6945, 2174.4492)
-show_rect = false
-=======
 [node name="HangingPlatform3" parent="Level/LevelSegment22" unique_id=1306662845 instance=ExtResource("21_grxpw")]
 position = Vector2(-2627.2593, -2895.1855)
 
@@ -1926,31 +1773,10 @@ position = Vector2(1222.7407, -4351.1855)
 [node name="LevelSegment21" type="VisibleOnScreenNotifier2D" parent="Level" unique_id=988424601]
 position = Vector2(124.18579, -34656.457)
 rect = Rect2(-3373.1858, -1186.543, 6945, 2174.4492)
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 script = ExtResource("21_oiyxd")
 segment_data = SubResource("Resource_thbe1")
 metadata/_custom_type_script = "uid://dppqx3q6ytet7"
 
-<<<<<<< HEAD
-[node name="CurvedTerrain3" type="Path2D" parent="Level/LevelSegment22" unique_id=795036150]
-process_mode = 4
-texture_filter = 4
-position = Vector2(-2122.6143, -126.257256)
-curve = SubResource("Curve2D_1dme8")
-script = ExtResource("3_yu8j2")
-generate_collision = false
-shadow_colour = null
-shadow_offset = null
-metadata/_custom_type_script = "uid://b5go11q4fwls4"
-
-[node name="CurvedTerrain4" type="Path2D" parent="Level/LevelSegment22" unique_id=639250280]
-texture_filter = 4
-position = Vector2(2122.6143, 126.257034)
-curve = SubResource("Curve2D_ogdwf")
-script = ExtResource("3_yu8j2")
-shadow_colour = null
-shadow_offset = null
-=======
 [node name="CurvedTerrain3" type="Path2D" parent="Level/LevelSegment21" unique_id=795036150]
 texture_filter = 4
 position = Vector2(-2122.6143, -126.25783)
@@ -1965,7 +1791,6 @@ position = Vector2(1772.8142, 207.45705)
 curve = SubResource("Curve2D_ogdwf")
 script = ExtResource("3_yu8j2")
 fill_texture = ExtResource("4_sllqb")
->>>>>>> 77b5379c89bffa6ec7f3d5eec678c9fe42c7d0d0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="PostProcess" parent="." unique_id=1121221467 instance=ExtResource("22_m5nn3")]
