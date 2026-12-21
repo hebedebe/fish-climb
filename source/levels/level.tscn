@@ -684,7 +684,7 @@ _data = {
 }
 point_count = 5
 
-[node name="TestLevel" type="Node" unique_id=1147868162]
+[node name="Level" type="Node" unique_id=1147868162]
 
 [node name="Background" type="Node2D" parent="." unique_id=943117830]
 

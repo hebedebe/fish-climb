@@ -8,6 +8,10 @@ var contained_scene_source: PackedScene
 func _ready() -> void:
 	if not default_scene_path.is_empty():
 		load_scene_from_path.call_deferred(default_scene_path)
+		
+	await get_tree().create_timer(0.1).timeout
+	DiscordRPC.details = "Underwater."
+	DiscordRPC.refresh()
 
 func load_scene_from_path(path: String) -> void:
 	var packed_scene := load(path)
