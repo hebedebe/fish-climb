@@ -1,15 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://bsxtktsci8a4t"]
+[gd_scene format=3 uid="uid://bsxtktsci8a4t"]
 
 [ext_resource type="Theme" uid="uid://d2eakbmaefnt6" path="res://addons/silent_wolf/assets/themes/sw_theme.tres" id="2_xs0b2"]
 [ext_resource type="PackedScene" uid="uid://clllbf6am8qdf" path="res://addons/silent_wolf/common/SWButton.tscn" id="4"]
-[ext_resource type="Script" path="res://addons/silent_wolf/examples/CustomLeaderboards/TimeBasedLboards.gd" id="5"]
+[ext_resource type="Script" uid="uid://cp0lpessoyubr" path="res://addons/silent_wolf/examples/CustomLeaderboards/TimeBasedLboards.gd" id="5"]
 
 [sub_resource type="Theme" id="3"]
 
-[node name="TimeBasedLBoards" type="Node2D"]
+[node name="TimeBasedLBoards" type="Node2D" unique_id=14590835]
 script = ExtResource("5")
 
-[node name="MainContainer" type="VBoxContainer" parent="."]
+[node name="MainContainer" type="VBoxContainer" parent="." unique_id=198050624]
 offset_left = 412.0
 offset_top = 95.0
 offset_right = 1516.0
@@ -17,95 +17,95 @@ offset_bottom = 734.0
 theme = ExtResource("2_xs0b2")
 theme_override_constants/separation = 128
 
-[node name="TitleContainer" type="CenterContainer" parent="MainContainer"]
+[node name="TitleContainer" type="CenterContainer" parent="MainContainer" unique_id=1735610512]
 layout_mode = 2
 
-[node name="Label2" type="Label" parent="MainContainer/TitleContainer"]
+[node name="Label2" type="Label" parent="MainContainer/TitleContainer" unique_id=1333196042]
 layout_mode = 2
 theme_override_font_sizes/font_size = 72
 text = "Leaderboard"
 
-[node name="Boards" type="HBoxContainer" parent="MainContainer"]
+[node name="Boards" type="HBoxContainer" parent="MainContainer" unique_id=1241191255]
 layout_mode = 2
 theme_override_constants/separation = 192
 alignment = 1
 
-[node name="Weekly" type="VBoxContainer" parent="MainContainer/Boards"]
+[node name="Weekly" type="VBoxContainer" parent="MainContainer/Boards" unique_id=163786149]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TitleContainer" type="CenterContainer" parent="MainContainer/Boards/Weekly"]
+[node name="TitleContainer" type="CenterContainer" parent="MainContainer/Boards/Weekly" unique_id=530911909]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MainContainer/Boards/Weekly/TitleContainer"]
+[node name="Label" type="Label" parent="MainContainer/Boards/Weekly/TitleContainer" unique_id=1948377713]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 36
 text = "This week"
 
-[node name="HighScores" type="CenterContainer" parent="MainContainer/Boards/Weekly"]
+[node name="HighScores" type="CenterContainer" parent="MainContainer/Boards/Weekly" unique_id=1244894543]
 layout_mode = 2
 size_flags_horizontal = 4
 theme = SubResource("3")
 
-[node name="ScoreItemContainer" type="VBoxContainer" parent="MainContainer/Boards/Weekly/HighScores"]
+[node name="ScoreItemContainer" type="VBoxContainer" parent="MainContainer/Boards/Weekly/HighScores" unique_id=1997774404]
 layout_mode = 2
 
-[node name="Monthly" type="VBoxContainer" parent="MainContainer/Boards"]
+[node name="Monthly" type="VBoxContainer" parent="MainContainer/Boards" unique_id=906425444]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TitleContainer" type="CenterContainer" parent="MainContainer/Boards/Monthly"]
+[node name="TitleContainer" type="CenterContainer" parent="MainContainer/Boards/Monthly" unique_id=143699371]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MainContainer/Boards/Monthly/TitleContainer"]
+[node name="Label" type="Label" parent="MainContainer/Boards/Monthly/TitleContainer" unique_id=772171504]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "This month"
 
-[node name="HighScores" type="CenterContainer" parent="MainContainer/Boards/Monthly"]
+[node name="HighScores" type="CenterContainer" parent="MainContainer/Boards/Monthly" unique_id=154985453]
 layout_mode = 2
 size_flags_horizontal = 4
 theme = SubResource("3")
 
-[node name="ScoreItemContainer" type="VBoxContainer" parent="MainContainer/Boards/Monthly/HighScores"]
+[node name="ScoreItemContainer" type="VBoxContainer" parent="MainContainer/Boards/Monthly/HighScores" unique_id=440371412]
 layout_mode = 2
 
-[node name="main" type="VBoxContainer" parent="MainContainer/Boards"]
+[node name="main" type="VBoxContainer" parent="MainContainer/Boards" unique_id=1441186148]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="TitleContainer" type="CenterContainer" parent="MainContainer/Boards/main"]
+[node name="TitleContainer" type="CenterContainer" parent="MainContainer/Boards/main" unique_id=2127515779]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MainContainer/Boards/main/TitleContainer"]
+[node name="Label" type="Label" parent="MainContainer/Boards/main/TitleContainer" unique_id=2001621217]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 text = "All time"
 
-[node name="HighScores" type="CenterContainer" parent="MainContainer/Boards/main"]
+[node name="HighScores" type="CenterContainer" parent="MainContainer/Boards/main" unique_id=847808578]
 layout_mode = 2
 size_flags_horizontal = 4
 theme = SubResource("3")
 
-[node name="ScoreItemContainer" type="VBoxContainer" parent="MainContainer/Boards/main/HighScores"]
+[node name="ScoreItemContainer" type="VBoxContainer" parent="MainContainer/Boards/main/HighScores" unique_id=1464135238]
 layout_mode = 2
 
-[node name="MessageContainer" type="CenterContainer" parent="MainContainer"]
+[node name="MessageContainer" type="CenterContainer" parent="MainContainer" unique_id=1352180712]
 visible = false
 layout_mode = 2
 
-[node name="TextMessage" type="Label" parent="MainContainer/MessageContainer"]
+[node name="TextMessage" type="Label" parent="MainContainer/MessageContainer" unique_id=54390721]
 layout_mode = 2
 text = "Loading scores..."
 
-[node name="CenterContainer" type="CenterContainer" parent="MainContainer"]
+[node name="CenterContainer" type="CenterContainer" parent="MainContainer" unique_id=780861623]
 layout_mode = 2
 
-[node name="CloseButtonContainer" type="CenterContainer" parent="MainContainer/CenterContainer"]
+[node name="CloseButtonContainer" type="CenterContainer" parent="MainContainer/CenterContainer" unique_id=989633843]
 layout_mode = 2
 
-[node name="CloseButton" parent="MainContainer/CenterContainer/CloseButtonContainer" instance=ExtResource("4")]
+[node name="CloseButton" parent="MainContainer/CenterContainer/CloseButtonContainer" unique_id=171231018 instance=ExtResource("4")]
 custom_minimum_size = Vector2(600, 80)
 layout_mode = 2
 theme_override_font_sizes/font_size = 36

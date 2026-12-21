@@ -1,15 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://de5nks52pxc80"]
+[gd_scene format=3 uid="uid://de5nks52pxc80"]
 
 [ext_resource type="Theme" uid="uid://d2eakbmaefnt6" path="res://addons/silent_wolf/assets/themes/sw_theme.tres" id="2_1tgjj"]
 [ext_resource type="PackedScene" uid="uid://clllbf6am8qdf" path="res://addons/silent_wolf/common/SWButton.tscn" id="4"]
-[ext_resource type="Script" path="res://addons/silent_wolf/examples/CustomLeaderboards/ReverseLeaderboard.gd" id="5"]
+[ext_resource type="Script" uid="uid://du02g4j7jyydl" path="res://addons/silent_wolf/examples/CustomLeaderboards/ReverseLeaderboard.gd" id="5"]
 
 [sub_resource type="Theme" id="2"]
 
-[node name="ReverseLeaderboard" type="Node2D"]
+[node name="ReverseLeaderboard" type="Node2D" unique_id=1041054803]
 script = ExtResource("5")
 
-[node name="Board" type="VBoxContainer" parent="."]
+[node name="Board" type="VBoxContainer" parent="." unique_id=234957185]
 offset_left = 722.0
 offset_top = 293.0
 offset_right = 1287.0
@@ -17,33 +17,33 @@ offset_bottom = 669.0
 theme = ExtResource("2_1tgjj")
 theme_override_constants/separation = 48
 
-[node name="TitleContainer" type="CenterContainer" parent="Board"]
+[node name="TitleContainer" type="CenterContainer" parent="Board" unique_id=367778537]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="Board/TitleContainer"]
+[node name="Label" type="Label" parent="Board/TitleContainer" unique_id=1416902639]
 layout_mode = 2
 theme_override_font_sizes/font_size = 72
 text = "Reverse Leaderboard"
 
-[node name="MessageContainer" type="CenterContainer" parent="Board"]
+[node name="MessageContainer" type="CenterContainer" parent="Board" unique_id=701683220]
 visible = false
 layout_mode = 2
 
-[node name="TextMessage" type="Label" parent="Board/MessageContainer"]
+[node name="TextMessage" type="Label" parent="Board/MessageContainer" unique_id=1445494068]
 layout_mode = 2
 text = "Loading scores..."
 
-[node name="HighScores" type="CenterContainer" parent="Board"]
+[node name="HighScores" type="CenterContainer" parent="Board" unique_id=1306417011]
 layout_mode = 2
 theme = SubResource("2")
 
-[node name="ScoreItemContainer" type="VBoxContainer" parent="Board/HighScores"]
+[node name="ScoreItemContainer" type="VBoxContainer" parent="Board/HighScores" unique_id=1282863749]
 layout_mode = 2
 
-[node name="CloseButtonContainer" type="CenterContainer" parent="Board"]
+[node name="CloseButtonContainer" type="CenterContainer" parent="Board" unique_id=1361961918]
 layout_mode = 2
 
-[node name="CloseButton" parent="Board/CloseButtonContainer" instance=ExtResource("4")]
+[node name="CloseButton" parent="Board/CloseButtonContainer" unique_id=482432151 instance=ExtResource("4")]
 custom_minimum_size = Vector2(600, 80)
 layout_mode = 2
 text = "Close Leaderboard"

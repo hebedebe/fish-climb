@@ -1,6 +1,6 @@
-[gd_scene load_steps=10 format=3 uid="uid://cfw0x112dbwyj"]
+[gd_scene format=3 uid="uid://cfw0x112dbwyj"]
 
-[ext_resource type="Script" path="res://addons/FileAccessWeb/examples/upload_file_example.gd" id="1_s6dap"]
+[ext_resource type="Script" uid="uid://cs8y8tfk1gc4k" path="res://addons/FileAccessWeb/examples/upload_file_example.gd" id="1_s6dap"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3h46t"]
 bg_color = Color(0, 0, 0, 1)
@@ -16,15 +16,15 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eqd2r"]
+bg_color = Color(0.372549, 0.372549, 0.372549, 1)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v0hm0"]
 bg_color = Color(0.168627, 0.168627, 0.168627, 1)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eqd2r"]
-bg_color = Color(0.372549, 0.372549, 0.372549, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_owjfu"]
 draw_center = false
@@ -42,7 +42,7 @@ border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
 
-[node name="Upload File Example" type="Control"]
+[node name="Upload File Example" type="Control" unique_id=1092576659]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -51,7 +51,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_s6dap")
 
-[node name="Window Background" type="Panel" parent="."]
+[node name="Window Background" type="Panel" parent="." unique_id=638845511]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -66,7 +66,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_3h46t")
 
-[node name="Margin Container" type="MarginContainer" parent="Window Background"]
+[node name="Margin Container" type="MarginContainer" parent="Window Background" unique_id=985802827]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -78,20 +78,20 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Window Background/Margin Container"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Window Background/Margin Container" unique_id=1242042922]
 layout_mode = 2
 
-[node name="Upload Button" type="Button" parent="Window Background/Margin Container/VBoxContainer"]
+[node name="Upload Button" type="Button" parent="Window Background/Margin Container/VBoxContainer" unique_id=1187070845]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_k6sdq")
-theme_override_styles/hover = SubResource("StyleBoxFlat_v0hm0")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_eqd2r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v0hm0")
 theme_override_styles/focus = SubResource("StyleBoxFlat_owjfu")
 text = "Upload File"
 
-[node name="Progress Bar" type="ProgressBar" parent="Window Background"]
+[node name="Progress Bar" type="ProgressBar" parent="Window Background" unique_id=698450709]
 unique_name_in_owner = true
 visible = false
 custom_minimum_size = Vector2(256, 0)
@@ -106,7 +106,7 @@ grow_vertical = 0
 theme_override_styles/background = SubResource("StyleBoxFlat_t5wel")
 theme_override_styles/fill = SubResource("StyleBoxFlat_yx3xo")
 
-[node name="Borders" type="Panel" parent="Window Background/Progress Bar"]
+[node name="Borders" type="Panel" parent="Window Background/Progress Bar" unique_id=1884272421]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -115,7 +115,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_fwgxq")
 
-[node name="Success Label" type="Label" parent="Window Background"]
+[node name="Success Label" type="Label" parent="Window Background" unique_id=1773741669]
 unique_name_in_owner = true
 visible = false
 layout_mode = 1

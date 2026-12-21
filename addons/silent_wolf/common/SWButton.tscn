@@ -1,4 +1,4 @@
 [gd_scene format=3 uid="uid://clllbf6am8qdf"]
 
-[node name="SWButton" type="Button"]
+[node name="SWButton" type="Button" unique_id=954565739]
 text = "Sample text"

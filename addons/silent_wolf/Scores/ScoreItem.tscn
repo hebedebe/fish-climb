@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://2wy4d8d5av0l"]
 
-[node name="ScoreItem" type="Panel"]
+[node name="ScoreItem" type="Panel" unique_id=252487132]
 custom_minimum_size = Vector2(500, 50)
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="PlayerName" type="RichTextLabel" parent="."]
+[node name="PlayerName" type="RichTextLabel" parent="." unique_id=1691372624]
 custom_minimum_size = Vector2(100, 25)
 layout_mode = 0
 offset_left = 8.0
@@ -14,7 +14,7 @@ offset_bottom = 50.0
 theme_override_font_sizes/normal_font_size = 32
 text = "1. Godzilla"
 
-[node name="Score" type="Label" parent="."]
+[node name="Score" type="Label" parent="." unique_id=217499976]
 layout_mode = 0
 offset_left = 359.0
 offset_top = 1.0

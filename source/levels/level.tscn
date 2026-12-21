@@ -709,7 +709,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -722,7 +722,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("5_f1a0d")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -744,7 +744,7 @@ edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
 bake_interval = 150.0
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -757,7 +757,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -779,7 +779,7 @@ edge_visible = false
 fill_texture = ExtResource("1_oiyxd")
 fill_texture_scale = Vector2(0.4, 0.4)
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -792,7 +792,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("1_oiyxd")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -813,7 +813,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("5_f1a0d")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -826,7 +826,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("1_oiyxd")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -847,7 +847,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("5_f1a0d")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -868,7 +868,7 @@ script = ExtResource("3_yu8j2")
 edge_visible = false
 fill_texture = ExtResource("4_sllqb")
 generate_collision = false
-shadow = false
+shadow_colour = Color(0, 0, 0, 0.22352941)
 visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
@@ -1798,4 +1798,4 @@ metadata/_custom_type_script = "uid://b5go11q4fwls4"
 [node name="GameOverlay" parent="." unique_id=657389411 instance=ExtResource("25_kloy6")]
 
 [node name="Player" parent="." unique_id=1896629207 instance=ExtResource("26_uvro3")]
-position = Vector2(-10976, -34020)
+position = Vector2(55, 147)
