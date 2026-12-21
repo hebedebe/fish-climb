@@ -15,7 +15,6 @@ config/version="main.157.0"
 run/main_scene="uid://cd16ous8alsgl"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="uid://cxwvbsaib3hsw"
-<<<<<<<HEADconfig/version="main.148.0"
 
 [audio]
 
