@@ -8,7 +8,7 @@ func _ready() -> void:
 
 func setting_updated(value) -> void:
 	print("Set setting %s to %s" % [target_setting, value])
-	SettingsManager.set_setting(target_setting, value)
+	SettingsManager.set_graphics_setting(target_setting, value)
 
 func refresh_selection() -> void:
 	selected = SettingsManager.get(target_setting)

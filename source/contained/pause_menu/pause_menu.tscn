@@ -21,6 +21,7 @@
 [ext_resource type="Script" uid="uid://exhb4r7v6l3r" path="res://source/contained/settings/scripts/antialiasing_box.gd" id="14_yxgq6"]
 [ext_resource type="Script" uid="uid://qtuywdxikejb" path="res://source/contained/pause_menu/scripts/show_timer_check_box.gd" id="15_wsr1x"]
 [ext_resource type="AudioStream" uid="uid://chxkakk7n5kty" path="res://source/common/sounds/tick.mp3" id="16_6gim1"]
+[ext_resource type="Script" uid="uid://bv6clt1m8arc6" path="res://source/contained/settings/scripts/shadows_box.gd" id="16_iqjgc"]
 [ext_resource type="Script" uid="uid://bl23reswtsoo8" path="res://source/contained/pause_menu/scripts/pattern_picker.gd" id="17_71yj7"]
 [ext_resource type="Script" uid="uid://bs8137kh8ifja" path="res://source/contained/pause_menu/scripts/pattern_strength_slider.gd" id="17_ijfxw"]
 [ext_resource type="Script" uid="uid://damlnfr3lo8b" path="res://source/contained/leaderboard/scripts/leaderboard_container.gd" id="21_4axkd"]
@@ -419,6 +420,24 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("14_0rbap")
 metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
+[node name="ShadowQuality" type="HBoxContainer" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer" unique_id=1666942416]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer/ShadowQuality" unique_id=123599326]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer/ShadowQuality" unique_id=314026567]
+layout_mode = 2
+text = "Shadows"
+
+[node name="CheckBox" type="CheckBox" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer/ShadowQuality" unique_id=465393869]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+button_pressed = true
+text = "tick this box twin"
+script = ExtResource("16_iqjgc")
 
 [node name="Antialiasing" type="HBoxContainer" parent="PauseMenu/PausePanel/VBoxContainer/GraphicsContainer/VBoxContainer" unique_id=1361566507]
 layout_mode = 2

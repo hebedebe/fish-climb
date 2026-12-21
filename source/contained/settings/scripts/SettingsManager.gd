@@ -11,6 +11,7 @@ enum QualityLevel {
 
 var grass_quality_level: QualityLevel = QualityLevel.HIGH
 var water_quality_level: QualityLevel = QualityLevel.HIGH
+var shadows_enabled: bool = true
 
 var show_timer: bool = true
 
@@ -23,15 +24,18 @@ func _ready() -> void:
 	
 	saver_node.add_property(&"grass_quality_level")
 	saver_node.add_property(&"water_quality_level")
+	saver_node.add_property(&"shadows_enabled")
 	saver_node.add_property(&"show_timer")
 	
 	saver_node.data_loaded.connect(graphics_settings_changed.emit)
 	saver_node.data_loaded.connect(gameplay_settings_changed.emit)
 
-func set_setting(property, value):
+func set_graphics_setting(property, value):
 	set(property, value)
+	print("set graphics setting %s to %s" % [property, value])
 	graphics_settings_changed.emit()
 
 func set_gameplay_setting(property, value):
 	set(property, value)
+	print("set gameplay setting %s to %s" % [property, value])
 	gameplay_settings_changed.emit()

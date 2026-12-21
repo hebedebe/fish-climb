@@ -98,6 +98,8 @@ func _ready() -> void:
 		process_mode = Node.PROCESS_MODE_DISABLED
 	
 	curve.changed.connect(editor_generate_terrain)
+	
+	SettingsManager.graphics_settings_changed.connect(update_shadow)
 
 func create_child_nodes() -> void:
 	polygon2d = Polygon2D.new()
@@ -201,7 +203,7 @@ func get_rect() -> Rect2:
 
 func update_shadow():
 	if shadow_polygon2d:
-		shadow_polygon2d.visible = shadow
+		shadow_polygon2d.visible = shadow and SettingsManager.shadows_enabled
 		shadow_polygon2d.color = shadow_colour
 		shadow_polygon2d.set_offset(shadow_offset)
 		shadow_polygon2d.z_index = shadow_z_index
