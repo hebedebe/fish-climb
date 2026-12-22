@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://cv82aymky8t3w"]
+
+[ext_resource type="Texture2D" uid="uid://c07240xp5nha8" path="res://source/common/textures/dirt.png" id="1_2va3g"]
+[ext_resource type="Texture2D" uid="uid://ciya18p0r3686" path="res://source/common/textures/ocean_1.JPG" id="2_78do5"]
+[ext_resource type="Shader" uid="uid://cis7hl82hoo7r" path="res://source/common/shaders/water.gdshader" id="3_1n3jc"]
+[ext_resource type="Script" uid="uid://bp1ybfc8lh1nw" path="res://source/contained/misc/scripts/water_rect.gd" id="4_e55gj"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_wjuib"]
+diffuse_texture = ExtResource("2_78do5")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_werwd"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_574oa"]
+noise = SubResource("FastNoiseLite_werwd")
+seamless = true
+
+[sub_resource type="Gradient" id="Gradient_kogck"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_tn76l"]
+frequency = 0.0004
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_kogck"]
+noise = SubResource("FastNoiseLite_tn76l")
+color_ramp = SubResource("Gradient_kogck")
+seamless = true
+seamless_blend_skirt = 0.307
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3ca7f"]
+shader = ExtResource("3_1n3jc")
+shader_parameter/waterNoise = SubResource("NoiseTexture2D_kogck")
+shader_parameter/waterDistortionNoise = SubResource("NoiseTexture2D_574oa")
+shader_parameter/waterColor = Color(0.117, 0.27, 0.58, 1)
+shader_parameter/colorCorection = 0.35
+shader_parameter/distortionForce = 0.01
+shader_parameter/WDBrightness = 0.60000000894072
+shader_parameter/WDFreq = 0.6
+shader_parameter/WDSize = 0.9
+shader_parameter/WDSpeed = 4.0
+shader_parameter/tiling = Vector2(1, 1)
+shader_parameter/offSetSpeed = Vector2(0.1, 0.1)
+shader_parameter/backGroundDirX = 0.00500000349738
+shader_parameter/backGroundDirY = 0.00500000349738
+shader_parameter/backgroundOffset = Vector2(0, 0)
+
+[node name="Parallax" type="Node2D" unique_id=1048648507]
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=782195573]
+z_index = -10
+scroll_scale = Vector2(0.6, 0.6)
+scroll_offset = Vector2(6, 0)
+repeat_size = Vector2(400, 400)
+repeat_times = 20
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D3" unique_id=265662759]
+modulate = Color(0.641934, 0.641934, 0.641934, 1)
+texture_repeat = 2
+scale = Vector2(2, 2)
+texture = ExtResource("1_2va3g")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1187185667]
+z_index = -5
+scroll_scale = Vector2(0.9, 0.9)
+scroll_offset = Vector2(6, 0)
+repeat_size = Vector2(756, 512)
+autoscroll = Vector2(5, 2)
+repeat_times = 8
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1030121536]
+modulate = Color(0.64, 0.64, 0.64, 0.5294118)
+texture_repeat = 2
+texture = SubResource("CanvasTexture_wjuib")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=172465496]
+modulate = Color(1, 1, 1, 0.45882353)
+z_index = -1
+repeat_size = Vector2(1024, 1024)
+autoscroll = Vector2(-7, 3)
+repeat_times = 8
+
+[node name="WaterRect" type="ColorRect" parent="Parallax2D2" unique_id=965221288]
+material = SubResource("ShaderMaterial_3ca7f")
+custom_minimum_size = Vector2(1024, 1024)
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+script = ExtResource("4_e55gj")
+metadata/_custom_type_script = "uid://bp1ybfc8lh1nw"
+metadata/_edit_use_anchors_ = true
