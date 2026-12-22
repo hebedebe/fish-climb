@@ -11,6 +11,7 @@
 [ext_resource type="AudioStream" uid="uid://chxkakk7n5kty" path="res://source/common/sounds/tick.mp3" id="6_b2h01"]
 [ext_resource type="AudioStream" uid="uid://bf4xk61uuey88" path="res://source/common/sounds/fish_slap.mp3" id="7_3iajn"]
 [ext_resource type="Script" uid="uid://c7wh5eose61tk" path="res://source/contained/ui/scripts/control_hover.gd" id="8_b2h01"]
+[ext_resource type="Texture2D" uid="uid://cy4ohbighomfp" path="res://data/dialogue_bubbles/rock/CONCGRAY.JPG" id="10_45jdr"]
 [ext_resource type="Script" uid="uid://b5go11q4fwls4" path="res://source/contained/curved_terrain/scripts/curved_terrain.gd" id="12_3iajn"]
 [ext_resource type="PackedScene" uid="uid://cv82aymky8t3w" path="res://source/contained/parallax/parallax.tscn" id="12_igiu6"]
 [ext_resource type="PackedScene" uid="uid://cm6gykwt0fjxj" path="res://source/contained/post_process/post_process.tscn" id="13_6wgp3"]
@@ -37,9 +38,16 @@ point_count = 9
 [sub_resource type="Curve2D" id="Curve2D_v38nf"]
 bake_interval = 100.0
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -2009, 1253, -122.31824, 507.62073, 122.31824, -507.62073, -1282, 458, -207.94101, 146.78189, 207.94101, -146.78189, -1151, -725, -207.94101, -140.66597, 207.94101, 140.66597, 2162, -749, 0, -354.7229, 0, 354.7229, 2174, 431, 0, 0, 0, 0, 2961, 1063, 0, 0, 0, 0, 3116, -1917, 0, 0, 0, 0, -1902, -2024)
+"points": PackedVector2Array(0, 0, 0, 0, -2009, 1253, -122.31824, 507.62073, 122.31824, -507.62073, -1282, 458, -207.94101, 146.78189, 207.94101, -146.78189, -1151, -725, -116.758316, -88.95872, 116.758316, 88.95872, -241.86572, -818.33826, -116.758316, -111.198395, 116.758316, 111.198395, -120, -468, -72.27896, 55.599197, 72.27896, -55.599197, 1104, -451, -83.398796, 61.15912, 83.398796, -61.15912, 1232, -807, -207.94101, -140.66597, 207.94101, 140.66597, 2162, -749, 0, -354.7229, 0, 354.7229, 2174, 431, 0, 0, 0, 0, 2961, 1063, 0, 0, 0, 0, 3116, -1917, 0, 0, 0, 0, -1902, -2024)
 }
-point_count = 8
+point_count = 12
+
+[sub_resource type="Curve2D" id="Curve2D_45jdr"]
+bake_interval = 50.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 341, -196, -37.025635, -42.871788, 37.025635, 42.871788, 686, -179, 42.871788, -44.820503, -42.871788, 44.820503, 693, 356, 29.230764, 27.282047, -29.230764, -27.282047, 307, 360, -70.15383, 3.8974352, 70.15383, -3.8974352, 327, -179)
+}
+point_count = 5
 
 [node name="MainMenu" type="Node" unique_id=1926008921]
 script = ExtResource("1_6guge")
@@ -58,7 +66,7 @@ z_index = 1
 
 [node name="Player" parent="." unique_id=1896629207 instance=ExtResource("15_xdh24")]
 z_index = -1
-position = Vector2(530, 196)
+position = Vector2(530, 586)
 
 [node name="GrassCurve" type="Path2D" parent="." unique_id=331689733]
 z_index = -1
@@ -68,6 +76,7 @@ scene = ExtResource("17_igiu6")
 metadata/_custom_type_script = "uid://ogq6jh0v4dn7"
 
 [node name="CurvedTerrain" type="Path2D" parent="." unique_id=1729395147]
+self_modulate = Color(0.76380855, 0.76380855, 0.7638085, 1)
 texture_filter = 4
 curve = SubResource("Curve2D_7c4kf")
 script = ExtResource("12_3iajn")
@@ -81,6 +90,14 @@ curve = SubResource("Curve2D_v38nf")
 script = ExtResource("12_3iajn")
 fill_texture = ExtResource("14_v38nf")
 visible_collision = false
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain3" type="Path2D" parent="." unique_id=1160527716]
+texture_filter = 4
+curve = SubResource("Curve2D_45jdr")
+script = ExtResource("12_3iajn")
+fill_texture = ExtResource("10_45jdr")
+bake_interval = 50.0
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="Canvas" type="CanvasLayer" parent="." unique_id=2127463946]
