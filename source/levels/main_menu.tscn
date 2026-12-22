@@ -72,6 +72,7 @@ texture_filter = 4
 curve = SubResource("Curve2D_7c4kf")
 script = ExtResource("12_3iajn")
 fill_texture = ExtResource("13_7c4kf")
+visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="CurvedTerrain2" type="Path2D" parent="." unique_id=2089613275]
@@ -79,6 +80,7 @@ texture_filter = 4
 curve = SubResource("Curve2D_v38nf")
 script = ExtResource("12_3iajn")
 fill_texture = ExtResource("14_v38nf")
+visible_collision = false
 metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [node name="Canvas" type="CanvasLayer" parent="." unique_id=2127463946]
