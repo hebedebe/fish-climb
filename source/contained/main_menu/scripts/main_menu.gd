@@ -11,9 +11,10 @@ func _ready() -> void:
 		for scene in scenes_to_preload:
 			ResourceLoader.load_threaded_request(scene)
 	
-	await get_tree().create_timer(0.1).timeout
-	DiscordRPC.details = "On the main menu."
-	DiscordRPC.refresh()
+	if DiscordRpcManager.RpcEnabled():
+		await get_tree().create_timer(0.1).timeout
+		DiscordRPC.details = "On the main menu."
+		DiscordRPC.refresh()
 
 func play():
 	print("Play")

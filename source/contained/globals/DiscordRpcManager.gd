@@ -1,6 +1,10 @@
 extends Node
 
 func _ready():
+	if not RpcEnabled():
+		print("Aborting Discord RPC setup")
+		return
+	
 	DiscordRPC.app_id = 1584424616531853464 # Application ID
 	DiscordRPC.details = "Loading..."
 	DiscordRPC.state = ""
@@ -13,3 +17,6 @@ func _ready():
 	# DiscordRPC.end_timestamp = int(Time.get_unix_time_from_system()) + 3600 # +1 hour in unix time / "01:00:00 remaining"
 
 	DiscordRPC.refresh() # Always refresh after changing the values!
+
+func RpcEnabled() -> bool:
+	return (not Utilities.is_web_export()) and type_exists("DiscordRPC")

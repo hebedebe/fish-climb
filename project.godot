@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Fish Climb"
-config/version="main.160.0"
+config/version="main.161.0"
 run/main_scene="uid://cd16ous8alsgl"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="uid://cxwvbsaib3hsw"
@@ -32,8 +32,8 @@ GameTimer="*uid://wt222lxtogol"
 SilentWolf="*res://addons/silent_wolf/SilentWolf.gd"
 LeaderboardManager="*uid://crfp70xj7lvj1"
 BuildOverlay="*uid://ci5spsld76qi"
+DiscordRpcManager="*uid://33k71578pw2i"
 DiscordRPCLoader="*res://addons/discord-rpc-gd/nodes/discord_autoload.gd"
-DiscordRpcInitialiser="*uid://33k71578pw2i"
 
 [dialogue_manager]
 
