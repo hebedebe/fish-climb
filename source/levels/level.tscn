@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bf4fe4aelm51o"]
 
 [ext_resource type="Texture2D" uid="uid://c07240xp5nha8" path="res://source/common/textures/dirt.png" id="1_oiyxd"]
+[ext_resource type="Script" uid="uid://ka352th8qpwh" path="res://source/contained/levels/scripts/level.gd" id="1_x0ggs"]
 [ext_resource type="Texture2D" uid="uid://ciya18p0r3686" path="res://source/common/textures/ocean_1.JPG" id="2_x0ggs"]
 [ext_resource type="Script" uid="uid://b5go11q4fwls4" path="res://source/contained/curved_terrain/scripts/curved_terrain.gd" id="3_yu8j2"]
 [ext_resource type="Texture2D" uid="uid://bcgo2een4wlxq" path="res://source/common/textures/rock.JPG" id="4_sllqb"]
@@ -685,6 +686,7 @@ _data = {
 point_count = 5
 
 [node name="Level" type="Node" unique_id=1147868162]
+script = ExtResource("1_x0ggs")
 
 [node name="Background" type="Node2D" parent="." unique_id=943117830]
 

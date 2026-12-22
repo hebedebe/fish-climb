@@ -6,6 +6,9 @@ extends Node
 @export_file("*.tscn") var scenes_to_preload: Array[String]
 
 func _ready() -> void:
+	SaveManager.saving_enabled = false
+	SaveManager.loading_enabled = false
+	
 	if preload_scenes:
 		print("preloading scenes..")
 		for scene in scenes_to_preload:

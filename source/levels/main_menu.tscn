@@ -11,6 +11,33 @@
 [ext_resource type="AudioStream" uid="uid://chxkakk7n5kty" path="res://source/common/sounds/tick.mp3" id="6_b2h01"]
 [ext_resource type="AudioStream" uid="uid://bf4xk61uuey88" path="res://source/common/sounds/fish_slap.mp3" id="7_3iajn"]
 [ext_resource type="Script" uid="uid://c7wh5eose61tk" path="res://source/contained/ui/scripts/control_hover.gd" id="8_b2h01"]
+[ext_resource type="Script" uid="uid://b5go11q4fwls4" path="res://source/contained/curved_terrain/scripts/curved_terrain.gd" id="12_3iajn"]
+[ext_resource type="Texture2D" uid="uid://c07240xp5nha8" path="res://source/common/textures/dirt.png" id="13_7c4kf"]
+[ext_resource type="Texture2D" uid="uid://bcgo2een4wlxq" path="res://source/common/textures/rock.JPG" id="14_v38nf"]
+[ext_resource type="PackedScene" uid="uid://d2f2uonx5sjhi" path="res://source/contained/player/player.tscn" id="15_xdh24"]
+[ext_resource type="Script" uid="uid://ogq6jh0v4dn7" path="res://source/contained/interactive_grass/scripts/interactive_grass_curve.gd" id="16_mqopu"]
+[ext_resource type="PackedScene" uid="uid://qm3jgcscb63x" path="res://source/contained/interactive_grass/interactive_grass.tscn" id="17_igiu6"]
+
+[sub_resource type="Curve2D" id="Curve2D_6wgp3"]
+bake_interval = 300.0
+_data = {
+"points": PackedVector2Array(-51.446144, -42.871784, 51.446144, 42.871784, -1293, 670, -105.03587, -30.01025, 105.03587, 30.01025, -942, 879, -312.96402, -4.2871785, 312.96402, 4.2871785, -312, 958, -259.3743, 27.866661, 259.3743, -27.866661, 248, 950, -68.59486, 0, 68.59486, 0, 846, 896, -90.03075, -8.574357, 90.03075, 8.574357, 1138, 907, -105.03587, -8.574357, 105.03587, 8.574357, 1569, 935, -109.32305, 40.728195, 109.32305, -40.728195, 1910, 892, -145.76407, 90.03075, 145.76407, -90.03075, 2182, 723)
+}
+point_count = 9
+
+[sub_resource type="Curve2D" id="Curve2D_7c4kf"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -2557, 455, 0, 0, 0, 0, -1556, 479, -305.7956, -116.202324, 305.7956, 116.202324, -925, 896, -470.92523, 24.463648, 470.92523, -24.463648, 756, 932, -244.63647, 128.43416, 244.63647, -128.43416, 1959, 932, 0, 0, 0, 0, 2579, 455, 0, 0, 0, 0, 3354, 419, 0, 0, 0, 0, 3568, 2362, 0, 0, 0, 0, -2867, 2374)
+}
+point_count = 9
+
+[sub_resource type="Curve2D" id="Curve2D_v38nf"]
+bake_interval = 100.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -2009, 1253, -122.31824, 507.62073, 122.31824, -507.62073, -1282, 458, -207.94101, 146.78189, 207.94101, -146.78189, -1151, -725, -207.94101, -140.66597, 207.94101, 140.66597, 2162, -749, 0, -354.7229, 0, 354.7229, 2174, 431, 0, 0, 0, 0, 2961, 1063, 0, 0, 0, 0, 3116, -1917, 0, 0, 0, 0, -1902, -2024)
+}
+point_count = 8
 
 [node name="MainMenu" type="Node" unique_id=1926008921]
 script = ExtResource("1_6guge")
@@ -33,9 +60,9 @@ anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 0.09
 offset_left = -2.0
-offset_top = 35.0
+offset_top = 82.0
 offset_right = -2.0
-offset_bottom = -0.3200035
+offset_bottom = 87.67999
 theme = ExtResource("2_8upjd")
 theme_override_fonts/font = ExtResource("3_cg4oe")
 theme_override_font_sizes/font_size = 64
@@ -152,5 +179,33 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("8_b2h01")
 metadata/_custom_type_script = "uid://c7wh5eose61tk"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1214736280]
+position = Vector2(499, 40)
+scale = Vector2(3, 3)
+zoom = Vector2(0.31, 0.31)
+
+[node name="Player" parent="." unique_id=1896629207 instance=ExtResource("15_xdh24")]
+position = Vector2(530, 196)
+
+[node name="GrassCurve" type="Path2D" parent="." unique_id=331689733]
+curve = SubResource("Curve2D_6wgp3")
+script = ExtResource("16_mqopu")
+scene = ExtResource("17_igiu6")
+metadata/_custom_type_script = "uid://ogq6jh0v4dn7"
+
+[node name="CurvedTerrain" type="Path2D" parent="." unique_id=1729395147]
+texture_filter = 4
+curve = SubResource("Curve2D_7c4kf")
+script = ExtResource("12_3iajn")
+fill_texture = ExtResource("13_7c4kf")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
+
+[node name="CurvedTerrain2" type="Path2D" parent="." unique_id=2089613275]
+texture_filter = 4
+curve = SubResource("Curve2D_v38nf")
+script = ExtResource("12_3iajn")
+fill_texture = ExtResource("14_v38nf")
+metadata/_custom_type_script = "uid://b5go11q4fwls4"
 
 [connection signal="pressed" from="Canvas/Control/CenterContainer/Buttons/PlayButton" to="." method="play"]

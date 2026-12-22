@@ -14,6 +14,9 @@ var event_listener: EventTrigger
 
 var auto_load: bool = true
 
+var saving_enabled: bool = false
+var loading_enabled: bool = false
+
 var autosave: bool = true
 var autosave_interval: float = 0.5
 
@@ -52,6 +55,9 @@ func autosave_loop() -> void:
 	autosave_loop()
 
 func save_game(mode: SaveMode, emit: bool = true) -> void:
+	if not saving_enabled:
+		print("Saving disabled.")
+		return
 	#check_saver_paths()
 	if emit:
 		saving.emit(mode)
@@ -65,6 +71,9 @@ func save_game(mode: SaveMode, emit: bool = true) -> void:
 		file.close()
 
 func load_game(mode: SaveMode, emit: bool = true) -> void:
+	if not loading_enabled:
+		print("Loading disabled.")
+		return
 	if not FileAccess.file_exists(get_save_path(mode)):
 		push_error("Cannot load from nonexistent file.")
 		return

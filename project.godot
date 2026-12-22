@@ -389,3 +389,4 @@ driver/threads/thread_model=2
 textures/vram_compression/import_etc2_astc=true
 textures/webp_compression/compression_method=4
 2d/shadow_atlas/size=128
+anti_aliasing/quality/msaa_2d=1
